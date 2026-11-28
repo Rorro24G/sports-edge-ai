@@ -1,6 +1,6 @@
 {
-  "fecha_cdmx": "2026-11-27",
-  "generado_utc": "2026-11-27T20:22:58.956301+00:00",
+  "fecha_cdmx": "2026-11-28",
+  "generado_utc": "2026-11-28T19:11:42.954007+00:00",
   "unidades_simuladas": 73,
   "ganadas": 45,
   "perdidas": 28,
@@ -1326,5 +1326,5 @@
   },
   "fuentes_con_error": [],
   "pendientes_de_verificar": 0,
-  "consultas_espn": 1
+  "consultas_espn": 0
 }
