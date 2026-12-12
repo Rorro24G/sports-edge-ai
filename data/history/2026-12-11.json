@@ -1,0 +1,92 @@
+{
+  "date_cdmx": "2026-12-11",
+  "generated_at_utc": "2026-12-12T04:37:29.668018+00:00",
+  "leagues": {
+    "NBA": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NBA",
+          "partido": "San Antonio Spurs @ Boston Celtics",
+          "fecha_cdmx": "2026-12-11",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NFL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [],
+      "errors": []
+    },
+    "NHL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NHL",
+          "partido": "New York Islanders @ Carolina Hurricanes",
+          "fecha_cdmx": "2026-12-11",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892907/islanders-hurricanes",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "New York Rangers @ Detroit Red Wings",
+          "fecha_cdmx": "2026-12-11",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892905/rangers-red-wings",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Calgary Flames @ Philadelphia Flyers",
+          "fecha_cdmx": "2026-12-11",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892906/flames-flyers",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Los Angeles Kings @ San Jose Sharks",
+          "fecha_cdmx": "2026-12-11",
+          "hora_cdmx": "21:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892908",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "pick_status": "SIN_MODELO_VALIDADO",
+  "reason": "No existe una probabilidad predictiva propia calibrada y validada"
+}
