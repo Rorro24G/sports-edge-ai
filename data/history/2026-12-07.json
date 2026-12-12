@@ -1,0 +1,137 @@
+{
+  "date_cdmx": "2026-12-07",
+  "generated_at_utc": "2026-12-08T00:51:42.669501+00:00",
+  "leagues": {
+    "NBA": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NBA",
+          "partido": "Miami Heat @ Indiana Pacers",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401937103",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Charlotte Hornets @ Toronto Raptors",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "18:30",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401937104",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Brooklyn Nets @ Chicago Bulls",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401937105/nets-bulls",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Golden State Warriors @ New Orleans Pelicans",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401937106/warriors-pelicans",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NFL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NFL",
+          "partido": "Dallas Cowboys @ Seattle Seahawks",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "19:15",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NHL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NHL",
+          "partido": "Colorado Avalanche @ New York Islanders",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892877/avalanche-islanders",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "New Jersey Devils @ New York Rangers",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892879",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Columbus Blue Jackets @ Tampa Bay Lightning",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892878",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Washington Capitals @ Vancouver Canucks",
+          "fecha_cdmx": "2026-12-07",
+          "hora_cdmx": "20:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892880/capitals-canucks",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "pick_status": "SIN_MODELO_VALIDADO",
+  "reason": "No existe una probabilidad predictiva propia calibrada y validada"
+}
