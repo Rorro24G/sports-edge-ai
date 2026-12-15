@@ -1,6 +1,6 @@
 {
-  "date_cdmx": "2026-12-13",
-  "generated_at_utc": "2026-12-14T02:43:13.844852+00:00",
+  "date_cdmx": "2026-12-15",
+  "generated_at_utc": "2026-12-15T08:59:15.323441+00:00",
   "leagues": {
     "NBA": {
       "coverage": {
@@ -11,66 +11,22 @@
       "events": [
         {
           "liga": "NBA",
-          "partido": "Boston Celtics @ Brooklyn Nets",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "14:00",
-          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets",
-          "estado": "POST",
+          "partido": "San Antonio Spurs @ Cleveland Cavaliers",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers",
+          "estado": "PRE",
           "datos_covers": "no_verificados_para_este_partido",
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         },
         {
           "liga": "NBA",
-          "partido": "Toronto Raptors @ Oklahoma City Thunder",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "14:30",
-          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910099/raptors-thunder",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NBA",
-          "partido": "Detroit Pistons @ Indiana Pacers",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "16:00",
-          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910100/pistons-pacers",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NBA",
-          "partido": "Houston Rockets @ Chicago Bulls",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "17:00",
-          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910101/rockets-bulls",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NBA",
-          "partido": "LA Clippers @ San Antonio Spurs",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "18:00",
-          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910102",
-          "estado": "IN",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NBA",
-          "partido": "New Orleans Pelicans @ Sacramento Kings",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "20:00",
-          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910103",
-          "estado": "IN",
+          "partido": "Denver Nuggets @ Portland Trail Blazers",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "22:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910116/nuggets-trail-blazers",
+          "estado": "PRE",
           "datos_covers": "no_verificados_para_este_partido",
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
@@ -84,151 +40,7 @@
         "espn": "consultado",
         "odds": "sin_proveedor"
       },
-      "events": [
-        {
-          "liga": "NFL",
-          "partido": "Tampa Bay Buccaneers @ Baltimore Ravens",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "New Orleans Saints @ Carolina Panthers",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Kansas City Chiefs @ Cincinnati Bengals",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Atlanta Falcons @ Cleveland Browns",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Tennessee Titans @ Detroit Lions",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873117/titans-lions",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Chicago Bears @ Miami Dolphins",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Denver Broncos @ New York Jets",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Indianapolis Colts @ Philadelphia Eagles",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Houston Texans @ Washington Commanders",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Los Angeles Chargers @ Las Vegas Raiders",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "15:05",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Los Angeles Rams @ San Francisco 49ers",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "15:25",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "New York Giants @ Seattle Seahawks",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "15:25",
-          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Buffalo Bills @ Green Bay Packers",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "19:20",
-          "fuente_espn": "https://www.espn.com/nfl/game?gameId=401873122",
-          "estado": "IN",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        }
-      ],
+      "events": [],
       "errors": []
     },
     "NHL": {
@@ -240,45 +52,1569 @@
       "events": [
         {
           "liga": "NHL",
-          "partido": "Boston Bruins @ Carolina Hurricanes",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "12:00",
-          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892922/bruins-hurricanes",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NHL",
-          "partido": "Columbus Blue Jackets @ New York Rangers",
-          "fecha_cdmx": "2026-12-13",
-          "hora_cdmx": "17:00",
-          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892923/blue-jackets-rangers",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NHL",
-          "partido": "Anaheim Ducks @ Toronto Maple Leafs",
-          "fecha_cdmx": "2026-12-13",
+          "partido": "Tampa Bay @ Pittsburgh",
+          "fecha_cdmx": "2026-12-15",
           "hora_cdmx": "18:00",
-          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892924/ducks-maple-leafs",
-          "estado": "POST",
-          "datos_covers": "no_verificados_para_este_partido",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.17,
+            3.06
+          ],
+          "momios_covers": [
+            "-128",
+            "+114"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 56.14,
+            "local": 46.73
+          },
+          "spreads_publicados": "-1.5 +195, +1.5 -230",
+          "totales_publicados": "o6.0 -118, u6.5 -118",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Tampa Bay @ Pittsburgh",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Tampa Bay",
+            "seleccion_de_referencia": "Tampa Bay ML",
+            "momio_covers": "-128",
+            "umbral_equilibrio_precio": 56.14,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "3.17 - 3.06",
+            "margen_proyectado": 0.11,
+            "total_proyectado": 6.23,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892935",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892935/lightning-penguins",
+            "lesiones": [
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Trevor van Riemsdyk",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Elmer Soderblom",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Egor Chinakhov",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Nikita Kucherov",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Anthony Cirelli",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Sam O'Reilly",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Emil Lilleberg",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Brandon Hagel",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Categoría": "Goals",
+                "Jugador": "Evgeni Malkin",
+                "Dato publicado": "11"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Categoría": "Assists",
+                "Jugador": "Erik Karlsson",
+                "Dato publicado": "24"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Categoría": "Points",
+                "Jugador": "Evgeni Malkin",
+                "Dato publicado": "29"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Categoría": "Goals",
+                "Jugador": "Jake Guentzel",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Categoría": "Assists",
+                "Jugador": "Nikita Kucherov",
+                "Dato publicado": "23"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Categoría": "Points",
+                "Jugador": "Jake Guentzel",
+                "Dato publicado": "36"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.365581+00:00"
+          },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         },
         {
           "liga": "NHL",
-          "partido": "Tampa Bay Lightning @ St. Louis Blues",
-          "fecha_cdmx": "2026-12-13",
+          "partido": "Calgary @ Buffalo",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.88,
+            3.37
+          ],
+          "momios_covers": [
+            "+136",
+            "-150"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 42.37,
+            "local": 60.0
+          },
+          "spreads_publicados": "+1.5 -180, -1.5 +164",
+          "totales_publicados": "o6.0 -125, u6.5 -118",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Calgary @ Buffalo",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Buffalo",
+            "seleccion_de_referencia": "Buffalo ML",
+            "momio_covers": "-150",
+            "umbral_equilibrio_precio": 60.0,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.88 - 3.37",
+            "margen_proyectado": 0.49,
+            "total_proyectado": 6.25,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892932",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892932/flames-sabres",
+            "lesiones": [
+              {
+                "Equipo": "Buffalo Sabres",
+                "Jugador": "Mattias Samuelsson",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Jugador": "Noah Ostlund",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Jugador": "Jonathan Huberdeau",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Jugador": "Brennan Othmann",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Jugador": "Kevin Bahl",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Buffalo Sabres",
+                "Categoría": "Goals",
+                "Jugador": "Tage Thompson",
+                "Dato publicado": "19"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Categoría": "Assists",
+                "Jugador": "Zach Benson",
+                "Dato publicado": "23"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Categoría": "Points",
+                "Jugador": "Tage Thompson",
+                "Dato publicado": "35"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Categoría": "Goals",
+                "Jugador": "Joel Farabee",
+                "Dato publicado": "11"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Categoría": "Assists",
+                "Jugador": "Joel Farabee",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Categoría": "Points",
+                "Jugador": "Joel Farabee",
+                "Dato publicado": "27"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.445678+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Carolina @ Columbus",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.71,
+            2.55
+          ],
+          "momios_covers": [
+            "-250",
+            "+220"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 71.43,
+            "local": 31.25
+          },
+          "spreads_publicados": "-1.5 +105, +1.5 -115",
+          "totales_publicados": "o6.0 -113, u6.5 -130",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Carolina @ Columbus",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Carolina",
+            "seleccion_de_referencia": "Carolina ML",
+            "momio_covers": "-250",
+            "umbral_equilibrio_precio": 71.43,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "3.71 - 2.55",
+            "margen_proyectado": 1.16,
+            "total_proyectado": 6.26,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892936",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892936/hurricanes-blue-jackets",
+            "lesiones": [],
+            "lideres": [
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Categoría": "Goals",
+                "Jugador": "Kent Johnson",
+                "Dato publicado": "10"
+              },
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Categoría": "Assists",
+                "Jugador": "Zach Werenski",
+                "Dato publicado": "20"
+              },
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Categoría": "Points",
+                "Jugador": "Zach Werenski",
+                "Dato publicado": "28"
+              },
+              {
+                "Equipo": "Carolina Hurricanes",
+                "Categoría": "Goals",
+                "Jugador": "Sebastian Aho",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "Carolina Hurricanes",
+                "Categoría": "Assists",
+                "Jugador": "Sebastian Aho",
+                "Dato publicado": "27"
+              },
+              {
+                "Equipo": "Carolina Hurricanes",
+                "Categoría": "Points",
+                "Jugador": "Sebastian Aho",
+                "Dato publicado": "44"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.520281+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Florida @ Boston",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.17,
+            3.16
+          ],
+          "momios_covers": [
+            "+100",
+            "-110"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 50.0,
+            "local": 52.38
+          },
+          "spreads_publicados": "+1.5 -265, -1.5 +220",
+          "totales_publicados": "o6.0 -120, u6.5 -115",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Florida @ Boston",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Florida",
+            "seleccion_de_referencia": "Florida ML",
+            "momio_covers": "+100",
+            "umbral_equilibrio_precio": 50.0,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "3.17 - 3.16",
+            "margen_proyectado": 0.01,
+            "total_proyectado": 6.33,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892931",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892931/panthers-bruins",
+            "lesiones": [
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "Hampus Lindholm",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "Nikita Zadorov",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "David Pastrnak",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "Elias Lindholm",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Florida Panthers",
+                "Jugador": "Matthew Tkachuk",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Boston Bruins",
+                "Categoría": "Goals",
+                "Jugador": "Casey Mittelstadt",
+                "Dato publicado": "12"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Categoría": "Assists",
+                "Jugador": "David Pastrnak",
+                "Dato publicado": "22"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Categoría": "Points",
+                "Jugador": "David Pastrnak",
+                "Dato publicado": "33"
+              },
+              {
+                "Equipo": "Florida Panthers",
+                "Categoría": "Goals",
+                "Jugador": "Brady Tkachuk",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "Florida Panthers",
+                "Categoría": "Assists",
+                "Jugador": "Matthew Tkachuk",
+                "Dato publicado": "32"
+              },
+              {
+                "Equipo": "Florida Panthers",
+                "Categoría": "Points",
+                "Jugador": "Matthew Tkachuk",
+                "Dato publicado": "40"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.593835+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "NY Rangers @ New Jersey",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.66,
+            3.67
+          ],
+          "momios_covers": [
+            "+190",
+            "-215"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 34.48,
+            "local": 68.25
+          },
+          "spreads_publicados": "+1.5 -130, -1.5 +116",
+          "totales_publicados": "o6.5 +100, u6.5 -110",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "NY Rangers @ New Jersey",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "New Jersey",
+            "seleccion_de_referencia": "New Jersey ML",
+            "momio_covers": "-215",
+            "umbral_equilibrio_precio": 68.25,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.66 - 3.67",
+            "margen_proyectado": 1.01,
+            "total_proyectado": 6.33,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892934",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892934/rangers-devils",
+            "lesiones": [
+              {
+                "Equipo": "New Jersey Devils",
+                "Jugador": "Evan Rodrigues",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Jugador": "Brett Pesce",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Jugador": "Cody Glass",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Jugador": "Jesper Bratt",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Jugador": "Johnathan Kovacevic",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Jugador": "Eeli Tolvanen",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Jugador": "Pavel Dorofeyev",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Jugador": "Gabe Perreault",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Jugador": "Alberts Smits",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Jugador": "Aidan Thompson",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "New Jersey Devils",
+                "Categoría": "Goals",
+                "Jugador": "Nico Hischier",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Categoría": "Assists",
+                "Jugador": "Jack Hughes",
+                "Dato publicado": "32"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Categoría": "Points",
+                "Jugador": "Jack Hughes",
+                "Dato publicado": "48"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Categoría": "Goals",
+                "Jugador": "Will Cuylle",
+                "Dato publicado": "13"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Categoría": "Assists",
+                "Jugador": "Adam Fox",
+                "Dato publicado": "30"
+              },
+              {
+                "Equipo": "New York Rangers",
+                "Categoría": "Points",
+                "Jugador": "Adam Fox",
+                "Dato publicado": "33"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.723241+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Los Angeles @ Detroit",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "18:30",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.0,
+            2.96
+          ],
+          "momios_covers": [
+            "-105",
+            "-107"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 51.22,
+            "local": 51.69
+          },
+          "spreads_publicados": "+1.5 -260, -1.5 +225",
+          "totales_publicados": "o5.5 -129, u6.0 -110",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Los Angeles @ Detroit",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "18:30",
+            "equipo_proyectado": "Los Angeles",
+            "seleccion_de_referencia": "Los Angeles ML",
+            "momio_covers": "-105",
+            "umbral_equilibrio_precio": 51.22,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "3 - 2.96",
+            "margen_proyectado": 0.04,
+            "total_proyectado": 5.96,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892933",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892933/kings-red-wings",
+            "lesiones": [
+              {
+                "Equipo": "Detroit Red Wings",
+                "Jugador": "John Gibson",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Jugador": "Michael Rasmussen",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Jugador": "Mason Appleton",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Jugador": "Sam Montembeault",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Los Angeles Kings",
+                "Jugador": "Quinton Byfield",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Detroit Red Wings",
+                "Categoría": "Goals",
+                "Jugador": "Lucas Raymond",
+                "Dato publicado": "12"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Categoría": "Assists",
+                "Jugador": "Moritz Seider",
+                "Dato publicado": "19"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Categoría": "Points",
+                "Jugador": "Lucas Raymond",
+                "Dato publicado": "30"
+              },
+              {
+                "Equipo": "Los Angeles Kings",
+                "Categoría": "Goals",
+                "Jugador": "Artemi Panarin",
+                "Dato publicado": "13"
+              },
+              {
+                "Equipo": "Los Angeles Kings",
+                "Categoría": "Assists",
+                "Jugador": "Artemi Panarin",
+                "Dato publicado": "20"
+              },
+              {
+                "Equipo": "Los Angeles Kings",
+                "Categoría": "Points",
+                "Jugador": "Artemi Panarin",
+                "Dato publicado": "33"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.836891+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Winnipeg @ St. Louis",
+          "fecha_cdmx": "2026-12-15",
           "hora_cdmx": "19:00",
-          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892925",
-          "estado": "IN",
-          "datos_covers": "no_verificados_para_este_partido",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.12,
+            3.22
+          ],
+          "momios_covers": [
+            "+111",
+            "-125"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 47.39,
+            "local": 55.56
+          },
+          "spreads_publicados": "+1.5 -225, -1.5 +198",
+          "totales_publicados": "o6.0 -130, u6.5 -115",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Winnipeg @ St. Louis",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "19:00",
+            "equipo_proyectado": "St. Louis",
+            "seleccion_de_referencia": "St. Louis ML",
+            "momio_covers": "-125",
+            "umbral_equilibrio_precio": 55.56,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "3.12 - 3.22",
+            "margen_proyectado": 0.1,
+            "total_proyectado": 6.34,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892937",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892937/jets-blues",
+            "lesiones": [
+              {
+                "Equipo": "St. Louis Blues",
+                "Jugador": "Tyler Tucker",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "St. Louis Blues",
+                "Jugador": "Dillon Dube",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Jugador": "Alex Iafallo",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Jugador": "Dylan DeMelo",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "St. Louis Blues",
+                "Categoría": "Goals",
+                "Jugador": "Jimmy Snuggerud",
+                "Dato publicado": "20"
+              },
+              {
+                "Equipo": "St. Louis Blues",
+                "Categoría": "Assists",
+                "Jugador": "Robert Thomas",
+                "Dato publicado": "30"
+              },
+              {
+                "Equipo": "St. Louis Blues",
+                "Categoría": "Points",
+                "Jugador": "Robert Thomas",
+                "Dato publicado": "36"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Categoría": "Goals",
+                "Jugador": "Kyle Connor",
+                "Dato publicado": "25"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Categoría": "Assists",
+                "Jugador": "Mark Scheifele",
+                "Dato publicado": "28"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Categoría": "Points",
+                "Jugador": "Kyle Connor",
+                "Dato publicado": "44"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.915651+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Toronto @ Minnesota",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "19:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.73,
+            3.53
+          ],
+          "momios_covers": [
+            "+163",
+            "-185"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 38.02,
+            "local": 64.91
+          },
+          "spreads_publicados": "+1.5 -155, -1.5 +136",
+          "totales_publicados": "o5.5 -135, u6.5 -135",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Toronto @ Minnesota",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "19:00",
+            "equipo_proyectado": "Minnesota",
+            "seleccion_de_referencia": "Minnesota ML",
+            "momio_covers": "-185",
+            "umbral_equilibrio_precio": 64.91,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.73 - 3.53",
+            "margen_proyectado": 0.8,
+            "total_proyectado": 6.26,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892939",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892939/maple-leafs-wild",
+            "lesiones": [
+              {
+                "Equipo": "Minnesota Wild",
+                "Jugador": "Yakov Trenin",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Minnesota Wild",
+                "Jugador": "Kirill Kaprizov",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Oliver Ekman-Larsson",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Chris Tanev",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Marshall Rifai",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Cade Webber",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Elvis Merzlikins",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Minnesota Wild",
+                "Categoría": "Goals",
+                "Jugador": "Kirill Kaprizov",
+                "Dato publicado": "21"
+              },
+              {
+                "Equipo": "Minnesota Wild",
+                "Categoría": "Assists",
+                "Jugador": "Kirill Kaprizov",
+                "Dato publicado": "31"
+              },
+              {
+                "Equipo": "Minnesota Wild",
+                "Categoría": "Points",
+                "Jugador": "Kirill Kaprizov",
+                "Dato publicado": "52"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Categoría": "Goals",
+                "Jugador": "Auston Matthews",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Categoría": "Assists",
+                "Jugador": "Auston Matthews",
+                "Dato publicado": "22"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Categoría": "Points",
+                "Jugador": "Auston Matthews",
+                "Dato publicado": "38"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:17.989574+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Seattle @ Nashville",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "19:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.67,
+            3.71
+          ],
+          "momios_covers": [
+            "+180",
+            "-200"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 35.71,
+            "local": 66.67
+          },
+          "spreads_publicados": "+1.5 -138, -1.5 +124",
+          "totales_publicados": "o6.0 -125, u6.5 -118",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Seattle @ Nashville",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "19:00",
+            "equipo_proyectado": "Nashville",
+            "seleccion_de_referencia": "Nashville ML",
+            "momio_covers": "-200",
+            "umbral_equilibrio_precio": 66.67,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.67 - 3.71",
+            "margen_proyectado": 1.04,
+            "total_proyectado": 6.38,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892938",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892938/kraken-predators",
+            "lesiones": [
+              {
+                "Equipo": "Seattle Kraken",
+                "Jugador": "Mackie Samoskevich",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Seattle Kraken",
+                "Jugador": "Berkly Catton",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Nashville Predators",
+                "Categoría": "Goals",
+                "Jugador": "Steven Stamkos",
+                "Dato publicado": "18"
+              },
+              {
+                "Equipo": "Nashville Predators",
+                "Categoría": "Assists",
+                "Jugador": "Roman Josi",
+                "Dato publicado": "27"
+              },
+              {
+                "Equipo": "Nashville Predators",
+                "Categoría": "Points",
+                "Jugador": "Steven Stamkos",
+                "Dato publicado": "38"
+              },
+              {
+                "Equipo": "Seattle Kraken",
+                "Categoría": "Goals",
+                "Jugador": "Jordan Eberle",
+                "Dato publicado": "10"
+              },
+              {
+                "Equipo": "Seattle Kraken",
+                "Categoría": "Assists",
+                "Jugador": "Brandon Montour",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "Seattle Kraken",
+                "Categoría": "Points",
+                "Jugador": "Brandon Montour",
+                "Dato publicado": "25"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:18.064585+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "NY Islanders @ Utah",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "20:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.87,
+            3.36
+          ],
+          "momios_covers": [
+            "+110",
+            "-125"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 47.62,
+            "local": 55.56
+          },
+          "spreads_publicados": "+1.5 -225, -1.5 +195",
+          "totales_publicados": "o5.5 -145, u6.5 -127",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "NY Islanders @ Utah",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "20:00",
+            "equipo_proyectado": "Utah",
+            "seleccion_de_referencia": "Utah ML",
+            "momio_covers": "-125",
+            "umbral_equilibrio_precio": 55.56,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.87 - 3.36",
+            "margen_proyectado": 0.49,
+            "total_proyectado": 6.23,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892940",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892940/islanders-mammoth",
+            "lesiones": [
+              {
+                "Equipo": "Utah Mammoth",
+                "Jugador": "Mikhail Sergachev",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Jugador": "Michael Carcone",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Jugador": "Maveric Lamoureux",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Ryan Pulock",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Anthony Duclair",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Kyle Palmieri",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Utah Mammoth",
+                "Categoría": "Goals",
+                "Jugador": "Logan Cooley",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Categoría": "Assists",
+                "Jugador": "Clayton Keller",
+                "Dato publicado": "29"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Categoría": "Points",
+                "Jugador": "Logan Cooley",
+                "Dato publicado": "37"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Categoría": "Goals",
+                "Jugador": "Bo Horvat",
+                "Dato publicado": "11"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Categoría": "Assists",
+                "Jugador": "Matthew Schaefer",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Categoría": "Points",
+                "Jugador": "Bo Horvat",
+                "Dato publicado": "27"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:18.191700+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Washington @ Dallas",
+          "fecha_cdmx": "2026-12-15",
+          "hora_cdmx": "20:30",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.03,
+            3.21
+          ],
+          "momios_covers": [
+            "+112",
+            "-122"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 47.17,
+            "local": 54.95
+          },
+          "spreads_publicados": "+1.5 -235, -1.5 +200",
+          "totales_publicados": "o6.0 -122, u6.5 -113",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Washington @ Dallas",
+            "fecha_cdmx": "2026-12-15",
+            "hora_cdmx": "20:30",
+            "equipo_proyectado": "Dallas",
+            "seleccion_de_referencia": "Dallas ML",
+            "momio_covers": "-122",
+            "umbral_equilibrio_precio": 54.95,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "3.03 - 3.21",
+            "margen_proyectado": 0.18,
+            "total_proyectado": 6.24,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892941",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892941/capitals-stars",
+            "lesiones": [
+              {
+                "Equipo": "Dallas Stars",
+                "Jugador": "Tyler Myers",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Dallas Stars",
+                "Jugador": "Radek Faksa",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Dallas Stars",
+                "Jugador": "Matt Duchene",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Dallas Stars",
+                "Jugador": "Lian Bichsel",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Jugador": "Jakob Chychrun",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Jugador": "Jordan Kyrou",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Dallas Stars",
+                "Categoría": "Goals",
+                "Jugador": "Jason Robertson",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "Dallas Stars",
+                "Categoría": "Assists",
+                "Jugador": "Mikko Rantanen",
+                "Dato publicado": "25"
+              },
+              {
+                "Equipo": "Dallas Stars",
+                "Categoría": "Points",
+                "Jugador": "Mikko Rantanen",
+                "Dato publicado": "41"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Categoría": "Goals",
+                "Jugador": "Alex Tuch",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Categoría": "Assists",
+                "Jugador": "Cole Hutson",
+                "Dato publicado": "18"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Categoría": "Points",
+                "Jugador": "Cole Hutson",
+                "Dato publicado": "31"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Vancouver Canucks vs. San Jose Sharks: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786739/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NHL coaches have the most wins in history?",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history"
+              },
+              {
+                "Titular ESPN": "Most consecutive games played in MLB, NFL, NBA, NHL",
+                "Enlace": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl"
+              },
+              {
+                "Titular ESPN": "Utah Mammoth vs. Colorado Avalanche: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50786419/game-highlights"
+              }
+            ],
+            "consulta_utc": "2026-12-15T08:59:18.264587+00:00"
+          },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         }
