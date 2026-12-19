@@ -1,0 +1,170 @@
+{
+  "date_cdmx": "2026-12-17",
+  "generated_at_utc": "2026-12-17T17:22:22.976865+00:00",
+  "leagues": {
+    "NBA": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NBA",
+          "partido": "Portland Trail Blazers @ Indiana Pacers",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Dallas Mavericks @ Philadelphia 76ers",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910131/mavericks-76ers",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Atlanta Hawks @ Denver Nuggets",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "20:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910132/hawks-nuggets",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NFL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NFL",
+          "partido": "San Francisco 49ers @ Los Angeles Chargers",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "19:15",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NHL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NHL",
+          "partido": "St. Louis Blues @ Boston Bruins",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Seattle Kraken @ Columbus Blue Jackets",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892951/kraken-blue-jackets",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Los Angeles Kings @ Pittsburgh Penguins",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892949/kings-penguins",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Calgary Flames @ Tampa Bay Lightning",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892947/flames-lightning",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Detroit Red Wings @ Washington Capitals",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892950/red-wings-capitals",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Toronto Maple Leafs @ New Jersey Devils",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "18:30",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892948/maple-leafs-devils",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Dallas Stars @ Edmonton Oilers",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892952/stars-oilers",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Carolina Hurricanes @ Utah Mammoth",
+          "fecha_cdmx": "2026-12-17",
+          "hora_cdmx": "20:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892953/hurricanes-mammoth",
+          "estado": "PRE",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "pick_status": "SIN_MODELO_VALIDADO",
+  "reason": "No existe una probabilidad predictiva propia calibrada y validada"
+}
