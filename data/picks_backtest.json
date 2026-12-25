@@ -1,12 +1,12 @@
 {
-  "fecha_cdmx": "2026-12-24",
-  "generado_utc": "2026-12-24T17:58:09.395019+00:00",
-  "unidades_simuladas": 221,
-  "ganadas": 131,
+  "fecha_cdmx": "2026-12-25",
+  "generado_utc": "2026-12-25T17:58:43.415114+00:00",
+  "unidades_simuladas": 222,
+  "ganadas": 132,
   "perdidas": 90,
-  "acierto_observado_pct": 59.28,
-  "beneficio_unidades": "-17.35",
-  "roi_observado_pct": -7.85,
+  "acierto_observado_pct": 59.46,
+  "beneficio_unidades": "-17.02",
+  "roi_observado_pct": -7.67,
   "metodo": "Una unidad hipotetica por referencia Covers prepartido, resuelta con resultado final ESPN. NO representa apuestas realizadas ni probabilidades de modelo validado.",
   "grades": {
     "2026-11-19|NBA|401910021": {
@@ -3986,6 +3986,24 @@
       "beneficio_unidad": "-1.00",
       "fuente_espn_resultado": "https://www.espn.com/nba/game/_/gameId/401910186/warriors-clippers",
       "calificado_utc": "2026-12-24T17:58:09.394936+00:00"
+    },
+    "2026-12-24|NFL|401873140": {
+      "id": "2026-12-24|NFL|401873140",
+      "fecha": "2026-12-24",
+      "liga": "NFL",
+      "partido": "Houston @ Philadelphia",
+      "evento_espn": "401873140",
+      "seleccion_covers": "Houston ML",
+      "lado_proyectado": "visitante",
+      "momio_covers": "-300",
+      "capturado_utc": "2026-12-24T17:58:04.625341+00:00",
+      "fuente_covers": "https://www.covers.com/picks/nfl",
+      "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+      "resultado": "ganado",
+      "resultado_espn": "Houston Texans 17 — 13 Philadelphia Eagles",
+      "beneficio_unidad": "0.33",
+      "fuente_espn_resultado": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+      "calificado_utc": "2026-12-25T17:58:43.415020+00:00"
     }
   },
   "fuentes_con_error": [],

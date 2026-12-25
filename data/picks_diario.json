@@ -1,6 +1,6 @@
 {
-  "date_cdmx": "2026-12-24",
-  "generated_at_utc": "2026-12-24T17:58:04.625341+00:00",
+  "date_cdmx": "2026-12-25",
+  "generated_at_utc": "2026-12-25T17:58:37.881954+00:00",
   "leagues": {
     "NBA": {
       "coverage": {
@@ -8,7 +8,639 @@
         "espn": "consultado",
         "odds": "sin_proveedor"
       },
-      "events": [],
+      "events": [
+        {
+          "liga": "NBA",
+          "partido": "Miami @ Boston",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "13:30",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            111.06,
+            117.95
+          ],
+          "momios_covers": [
+            "+191",
+            "-220"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 34.36,
+            "local": 68.75
+          },
+          "spreads_publicados": "+6.5 +100, -6.5 -105",
+          "totales_publicados": "o226.5 -109, u227.5 -115",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "Miami @ Boston",
+            "fecha_cdmx": "2026-12-25",
+            "hora_cdmx": "13:30",
+            "equipo_proyectado": "Boston",
+            "seleccion_de_referencia": "Boston ML",
+            "momio_covers": "-220",
+            "umbral_equilibrio_precio": 68.75,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "111.06 - 117.95",
+            "margen_proyectado": 6.89,
+            "total_proyectado": 229.01,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401909098",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics",
+            "lesiones": [
+              {
+                "Equipo": "Boston Celtics",
+                "Jugador": "Amari Williams",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Boston Celtics",
+                "Categoría": "Points",
+                "Jugador": "Jayson Tatum",
+                "Dato publicado": "27.7"
+              },
+              {
+                "Equipo": "Boston Celtics",
+                "Categoría": "Assists",
+                "Jugador": "Jayson Tatum",
+                "Dato publicado": "6.8"
+              },
+              {
+                "Equipo": "Boston Celtics",
+                "Categoría": "Rebounds",
+                "Jugador": "Neemias Queta",
+                "Dato publicado": "7.6"
+              },
+              {
+                "Equipo": "Miami Heat",
+                "Categoría": "Points",
+                "Jugador": "Giannis Antetokounmpo",
+                "Dato publicado": "27.4"
+              },
+              {
+                "Equipo": "Miami Heat",
+                "Categoría": "Assists",
+                "Jugador": "Davion Mitchell",
+                "Dato publicado": "8.9"
+              },
+              {
+                "Equipo": "Miami Heat",
+                "Categoría": "Rebounds",
+                "Jugador": "Giannis Antetokounmpo",
+                "Dato publicado": "12.6"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+              },
+              {
+                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
+              },
+              {
+                "Titular ESPN": "How sustainable is Lakers' early-season success?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
+                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+              },
+              {
+                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+              }
+            ],
+            "consulta_utc": "2026-12-25T17:58:38.137476+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Philadelphia @ L.A. Lakers",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "16:00",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            109.94,
+            111.82
+          ],
+          "momios_covers": [
+            "+100",
+            "-110"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 50.0,
+            "local": 52.38
+          },
+          "spreads_publicados": "+1.5 -115, -1.5 +101",
+          "totales_publicados": "o219.5 -108, u220.5 -110",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "Philadelphia @ L.A. Lakers",
+            "fecha_cdmx": "2026-12-25",
+            "hora_cdmx": "16:00",
+            "equipo_proyectado": "L.A. Lakers",
+            "seleccion_de_referencia": "L.A. Lakers ML",
+            "momio_covers": "-110",
+            "umbral_equilibrio_precio": 52.38,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "109.94 - 111.82",
+            "margen_proyectado": 1.88,
+            "total_proyectado": 221.76,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401909099",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers",
+            "lesiones": [
+              {
+                "Equipo": "Los Angeles Lakers",
+                "Jugador": "Luka Doncic",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Philadelphia 76ers",
+                "Jugador": "Joel Embiid",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Philadelphia 76ers",
+                "Jugador": "Adem Bona",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Philadelphia 76ers",
+                "Jugador": "LeBron James",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Philadelphia 76ers",
+                "Jugador": "Ariel Hukporti",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Los Angeles Lakers",
+                "Categoría": "Points",
+                "Jugador": "Luka Doncic",
+                "Dato publicado": "36.0"
+              },
+              {
+                "Equipo": "Los Angeles Lakers",
+                "Categoría": "Assists",
+                "Jugador": "Luka Doncic",
+                "Dato publicado": "7.8"
+              },
+              {
+                "Equipo": "Los Angeles Lakers",
+                "Categoría": "Rebounds",
+                "Jugador": "Walker Kessler",
+                "Dato publicado": "11.2"
+              },
+              {
+                "Equipo": "Philadelphia 76ers",
+                "Categoría": "Points",
+                "Jugador": "Tyrese Maxey",
+                "Dato publicado": "24.0"
+              },
+              {
+                "Equipo": "Philadelphia 76ers",
+                "Categoría": "Assists",
+                "Jugador": "LeBron James",
+                "Dato publicado": "6.5"
+              },
+              {
+                "Equipo": "Philadelphia 76ers",
+                "Categoría": "Rebounds",
+                "Jugador": "Joel Embiid",
+                "Dato publicado": "8.8"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+              },
+              {
+                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
+              },
+              {
+                "Titular ESPN": "How sustainable is Lakers' early-season success?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
+                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+              },
+              {
+                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+              }
+            ],
+            "consulta_utc": "2026-12-25T17:58:38.188169+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Oklahoma City @ Minnesota",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "19:00",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            109.9,
+            113.65
+          ],
+          "momios_covers": [
+            "+160",
+            "-182"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 38.46,
+            "local": 64.54
+          },
+          "spreads_publicados": "+4.5 -105, -4.5 -108",
+          "totales_publicados": "o222.5 -115, u223.5 -110",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "Oklahoma City @ Minnesota",
+            "fecha_cdmx": "2026-12-25",
+            "hora_cdmx": "19:00",
+            "equipo_proyectado": "Minnesota",
+            "seleccion_de_referencia": "Minnesota ML",
+            "momio_covers": "-182",
+            "umbral_equilibrio_precio": 64.54,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "109.9 - 113.65",
+            "margen_proyectado": 3.75,
+            "total_proyectado": 223.55,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401909100",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves",
+            "lesiones": [
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Jugador": "Donte DiVincenzo",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Jugador": "Terrence Shannon Jr.",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Jugador": "Bones Hyland",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Jugador": "Joan Beringer",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Jugador": "Jonathan Kuminga",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Jugador": "Jaylin Williams",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Jugador": "Ajay Mitchell",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Jugador": "Jalen Williams",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Jugador": "Thomas Sorber",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Jugador": "Cason Wallace",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Categoría": "Points",
+                "Jugador": "LaMelo Ball",
+                "Dato publicado": "19.1"
+              },
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Categoría": "Assists",
+                "Jugador": "LaMelo Ball",
+                "Dato publicado": "6.5"
+              },
+              {
+                "Equipo": "Minnesota Timberwolves",
+                "Categoría": "Rebounds",
+                "Jugador": "Rudy Gobert",
+                "Dato publicado": "10.4"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Categoría": "Points",
+                "Jugador": "Shai Gilgeous-Alexander",
+                "Dato publicado": "30.5"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Categoría": "Assists",
+                "Jugador": "Shai Gilgeous-Alexander",
+                "Dato publicado": "5.1"
+              },
+              {
+                "Equipo": "Oklahoma City Thunder",
+                "Categoría": "Rebounds",
+                "Jugador": "Isaiah Hartenstein",
+                "Dato publicado": "11.1"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+              },
+              {
+                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
+              },
+              {
+                "Titular ESPN": "How sustainable is Lakers' early-season success?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
+                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+              },
+              {
+                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+              }
+            ],
+            "consulta_utc": "2026-12-25T17:58:38.245212+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Denver @ Golden State",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "21:30",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            118.58,
+            116.38
+          ],
+          "momios_covers": [
+            "-180",
+            "+165"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 64.29,
+            "local": 37.74
+          },
+          "spreads_publicados": "-4.5 -108, +4.5 -106",
+          "totales_publicados": "o235.5 -110, u236.5 -109",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "Denver @ Golden State",
+            "fecha_cdmx": "2026-12-25",
+            "hora_cdmx": "21:30",
+            "equipo_proyectado": "Denver",
+            "seleccion_de_referencia": "Denver ML",
+            "momio_covers": "-180",
+            "umbral_equilibrio_precio": 64.29,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "118.58 - 116.38",
+            "margen_proyectado": 2.2,
+            "total_proyectado": 234.96,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401909101",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401909101/nuggets-warriors",
+            "lesiones": [
+              {
+                "Equipo": "Golden State Warriors",
+                "Jugador": "De'Anthony Melton",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Golden State Warriors",
+                "Jugador": "Draymond Green",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Golden State Warriors",
+                "Jugador": "Stephen Curry",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Golden State Warriors",
+                "Jugador": "Moses Moody",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Golden State Warriors",
+                "Jugador": "Jimmy Butler III",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Denver Nuggets",
+                "Jugador": "Spencer Jones",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Denver Nuggets",
+                "Jugador": "Trevon Brazile",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Denver Nuggets",
+                "Jugador": "DeMar DeRozan",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Golden State Warriors",
+                "Categoría": "Points",
+                "Jugador": "Yaxel Lendeborg",
+                "Dato publicado": "18.3"
+              },
+              {
+                "Equipo": "Golden State Warriors",
+                "Categoría": "Assists",
+                "Jugador": "Draymond Green",
+                "Dato publicado": "6.0"
+              },
+              {
+                "Equipo": "Golden State Warriors",
+                "Categoría": "Rebounds",
+                "Jugador": "Yaxel Lendeborg",
+                "Dato publicado": "7.2"
+              },
+              {
+                "Equipo": "Denver Nuggets",
+                "Categoría": "Points",
+                "Jugador": "Jamal Murray",
+                "Dato publicado": "26.1"
+              },
+              {
+                "Equipo": "Denver Nuggets",
+                "Categoría": "Assists",
+                "Jugador": "Nikola Jokic",
+                "Dato publicado": "8.9"
+              },
+              {
+                "Equipo": "Denver Nuggets",
+                "Categoría": "Rebounds",
+                "Jugador": "Nikola Jokic",
+                "Dato publicado": "10.0"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+              },
+              {
+                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
+              },
+              {
+                "Titular ESPN": "How sustainable is Lakers' early-season success?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+              },
+              {
+                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
+                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+              },
+              {
+                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+              }
+            ],
+            "consulta_utc": "2026-12-25T17:58:38.306012+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "San Antonio Spurs @ New York Knicks",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "11:00",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401909097",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
       "errors": []
     },
     "NFL": {
@@ -20,39 +652,39 @@
       "events": [
         {
           "liga": "NFL",
-          "partido": "Houston @ Philadelphia",
-          "fecha_cdmx": "2026-12-24",
-          "hora_cdmx": "19:15",
+          "partido": "Green Bay @ Chicago",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "12:00",
           "fuente_covers": "https://www.covers.com/picks/nfl",
           "proyeccion_covers": [
-            17.47,
-            17.27
+            23.42,
+            24.59
           ],
           "momios_covers": [
-            "-300",
-            "+265"
+            "+160",
+            "-172"
           ],
           "probabilidad_implicita_mercado": {
-            "visitante": 75.0,
-            "local": 27.4
+            "visitante": 38.46,
+            "local": 63.24
           },
-          "spreads_publicados": "-6.5 -108, +6.5 -105",
-          "totales_publicados": "o35.5 -108, u35.5 -105",
+          "spreads_publicados": "+3.5 -115, -3.5 +105",
+          "totales_publicados": "o47.5 -105, u47.5 -105",
           "porcentajes_covers": null,
           "momios_casas": [],
           "referencia_covers": {
             "liga": "NFL",
-            "partido": "Houston @ Philadelphia",
-            "fecha_cdmx": "2026-12-24",
-            "hora_cdmx": "19:15",
-            "equipo_proyectado": "Houston",
-            "seleccion_de_referencia": "Houston ML",
-            "momio_covers": "-300",
-            "umbral_equilibrio_precio": 75.0,
-            "lado_proyectado": "visitante",
-            "marcador_proyectado": "17.47 - 17.27",
-            "margen_proyectado": 0.2,
-            "total_proyectado": 34.74,
+            "partido": "Green Bay @ Chicago",
+            "fecha_cdmx": "2026-12-25",
+            "hora_cdmx": "12:00",
+            "equipo_proyectado": "Chicago",
+            "seleccion_de_referencia": "Chicago ML",
+            "momio_covers": "-172",
+            "umbral_equilibrio_precio": 63.24,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "23.42 - 24.59",
+            "margen_proyectado": 1.17,
+            "total_proyectado": 48.01,
             "tipo": "PROYECCION_COVERS_NO_VALIDADA",
             "fuente": "https://www.covers.com/picks/nfl",
             "vigente_para_analisis_prepartido": true,
@@ -63,156 +695,566 @@
             "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
           },
           "espn": {
-            "evento": "401873140",
+            "evento": "401873141",
             "estado": "PRE",
-            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
             "lesiones": [
               {
-                "Equipo": "Philadelphia Eagles",
-                "Jugador": "Riq Woolen",
+                "Equipo": "Chicago Bears",
+                "Jugador": "Salvon Ahmed",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Philadelphia Eagles",
-                "Jugador": "Jalen Carter",
+                "Equipo": "Chicago Bears",
+                "Jugador": "Case Keenum",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Chicago Bears",
+                "Jugador": "Jordan van den Berg",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Chicago Bears",
+                "Jugador": "Zavier Scott",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Chicago Bears",
+                "Jugador": "Elijah Hicks",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Jugador": "Kaleb Johnson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Jugador": "Travis Glover",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Jugador": "Donovan Jennings",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Jugador": "Jager Burton",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Jugador": "Collin Oliver",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Chicago Bears",
+                "Categoría": "Passing Yards",
+                "Jugador": "Caleb Williams",
+                "Dato publicado": "235/357, 2,919 YDS, 18 TD, 7 INT"
+              },
+              {
+                "Equipo": "Chicago Bears",
+                "Categoría": "Rushing Yards",
+                "Jugador": "D'Andre Swift",
+                "Dato publicado": "198 CAR, 752 YDS, 12 TD"
+              },
+              {
+                "Equipo": "Chicago Bears",
+                "Categoría": "Receiving Yards",
+                "Jugador": "Rome Odunze",
+                "Dato publicado": "56 REC, 954 YDS, 5 TD"
+              },
+              {
+                "Equipo": "Chicago Bears",
+                "Categoría": "Sacks",
+                "Jugador": "Montez Sweat",
+                "Dato publicado": "6"
+              },
+              {
+                "Equipo": "Chicago Bears",
+                "Categoría": "Tackles",
+                "Jugador": "Dillon Thieneman",
+                "Dato publicado": "97"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Categoría": "Passing Yards",
+                "Jugador": "Jordan Love",
+                "Dato publicado": "314/494, 3,877 YDS, 29 TD, 10 INT"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Categoría": "Rushing Yards",
+                "Jugador": "Josh Jacobs",
+                "Dato publicado": "95 CAR, 307 YDS, 3 TD"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Categoría": "Receiving Yards",
+                "Jugador": "Christian Watson",
+                "Dato publicado": "72 REC, 1,188 YDS, 11 TD"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Categoría": "Sacks",
+                "Jugador": "Lukas Van Ness",
+                "Dato publicado": "8"
+              },
+              {
+                "Equipo": "Green Bay Packers",
+                "Categoría": "Tackles",
+                "Jugador": "Evan Williams",
+                "Dato publicado": "111"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+              },
+              {
+                "Titular ESPN": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+              },
+              {
+                "Titular ESPN": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa"
+              },
+              {
+                "Titular ESPN": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago"
+              },
+              {
+                "Titular ESPN": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record"
+              },
+              {
+                "Titular ESPN": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs"
+              }
+            ],
+            "consulta_utc": "2026-12-25T17:58:41.316467+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Buffalo @ Denver",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "15:30",
+          "fuente_covers": "https://www.covers.com/picks/nfl",
+          "proyeccion_covers": [
+            25.28,
+            24.35
+          ],
+          "momios_covers": [
+            "-169",
+            "+155"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 62.83,
+            "local": 39.22
+          },
+          "spreads_publicados": "-2.5 -135, +2.5 +110",
+          "totales_publicados": "o52.5 -113, u53.5 -110",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NFL",
+            "partido": "Buffalo @ Denver",
+            "fecha_cdmx": "2026-12-25",
+            "hora_cdmx": "15:30",
+            "equipo_proyectado": "Buffalo",
+            "seleccion_de_referencia": "Buffalo ML",
+            "momio_covers": "-169",
+            "umbral_equilibrio_precio": 62.83,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "25.28 - 24.35",
+            "margen_proyectado": 0.93,
+            "total_proyectado": 49.63,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nfl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401873142",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
+            "lesiones": [
+              {
+                "Equipo": "Denver Broncos",
+                "Jugador": "Jonathon Cooper",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Denver Broncos",
+                "Jugador": "Alex Singleton",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Denver Broncos",
+                "Jugador": "Malcolm Roach",
                 "Estado ESPN": "Questionable",
                 "Motivo": "INJURY_STATUS_QUESTIONABLE"
               },
               {
-                "Equipo": "Philadelphia Eagles",
-                "Jugador": "Byron Young",
+                "Equipo": "Denver Broncos",
+                "Jugador": "Mike McGlinchey",
+                "Estado ESPN": "Questionable",
+                "Motivo": "INJURY_STATUS_QUESTIONABLE"
+              },
+              {
+                "Equipo": "Denver Broncos",
+                "Jugador": "Caleb Lohner",
                 "Estado ESPN": "Injured Reserve",
                 "Motivo": "INJURY_STATUS_IR"
               },
               {
-                "Equipo": "Philadelphia Eagles",
-                "Jugador": "Joe Milton III",
+                "Equipo": "Buffalo Bills",
+                "Jugador": "Zane Durant",
                 "Estado ESPN": "Injured Reserve",
                 "Motivo": "INJURY_STATUS_IR"
               },
               {
-                "Equipo": "Philadelphia Eagles",
-                "Jugador": "Darius Cooper",
+                "Equipo": "Buffalo Bills",
+                "Jugador": "Landon Jackson",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Houston Texans",
-                "Jugador": "Ed Ingram",
+                "Equipo": "Buffalo Bills",
+                "Jugador": "Greg Gaines",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Buffalo Bills",
+                "Jugador": "Keleki Latu",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Houston Texans",
-                "Jugador": "Tommy Togiai",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Houston Texans",
-                "Jugador": "Henry To'oTo'o",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Houston Texans",
-                "Jugador": "Marlin Klein",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Houston Texans",
-                "Jugador": "Tank Dell",
+                "Equipo": "Buffalo Bills",
+                "Jugador": "Greg Rousseau",
                 "Estado ESPN": "Questionable",
                 "Motivo": "INJURY_STATUS_QUESTIONABLE"
               }
             ],
             "lideres": [
               {
-                "Equipo": "Philadelphia Eagles",
+                "Equipo": "Denver Broncos",
                 "Categoría": "Passing Yards",
-                "Jugador": "Joe Milton III",
-                "Dato publicado": "91/156, 1,100 YDS, 6 TD, 4 INT"
+                "Jugador": "Bo Nix",
+                "Dato publicado": "292/468, 3,022 YDS, 19 TD, 10 INT"
               },
               {
-                "Equipo": "Philadelphia Eagles",
+                "Equipo": "Denver Broncos",
                 "Categoría": "Rushing Yards",
-                "Jugador": "Saquon Barkley",
-                "Dato publicado": "125 CAR, 558 YDS, 6 TD"
+                "Jugador": "Jonah Coleman",
+                "Dato publicado": "128 CAR, 505 YDS, 9 TD"
               },
               {
-                "Equipo": "Philadelphia Eagles",
+                "Equipo": "Denver Broncos",
                 "Categoría": "Receiving Yards",
-                "Jugador": "DeVonta Smith",
-                "Dato publicado": "50 REC, 710 YDS, 6 TD"
+                "Jugador": "Jaylen Waddle",
+                "Dato publicado": "50 REC, 566 YDS, 3 TD"
               },
               {
-                "Equipo": "Philadelphia Eagles",
+                "Equipo": "Denver Broncos",
                 "Categoría": "Sacks",
-                "Jugador": "Nolan Smith Jr.",
+                "Jugador": "Nik Bonitto",
                 "Dato publicado": "8"
               },
               {
-                "Equipo": "Philadelphia Eagles",
+                "Equipo": "Denver Broncos",
                 "Categoría": "Tackles",
-                "Jugador": "Jihaad Campbell",
-                "Dato publicado": "98"
+                "Jugador": "Alex Singleton",
+                "Dato publicado": "155"
               },
               {
-                "Equipo": "Houston Texans",
+                "Equipo": "Buffalo Bills",
                 "Categoría": "Passing Yards",
-                "Jugador": "C.J. Stroud",
-                "Dato publicado": "332/523, 3,729 YDS, 27 TD, 8 INT"
+                "Jugador": "Josh Allen",
+                "Dato publicado": "267/416, 3,377 YDS, 24 TD, 14 INT"
               },
               {
-                "Equipo": "Houston Texans",
+                "Equipo": "Buffalo Bills",
                 "Categoría": "Rushing Yards",
-                "Jugador": "Woody Marks",
-                "Dato publicado": "141 CAR, 496 YDS, 2 TD"
+                "Jugador": "James Cook III",
+                "Dato publicado": "290 CAR, 1,441 YDS, 13 TD"
               },
               {
-                "Equipo": "Houston Texans",
+                "Equipo": "Buffalo Bills",
                 "Categoría": "Receiving Yards",
-                "Jugador": "Nico Collins",
-                "Dato publicado": "61 REC, 773 YDS, 6 TD"
+                "Jugador": "Khalil Shakir",
+                "Dato publicado": "60 REC, 860 YDS, 4 TD"
               },
               {
-                "Equipo": "Houston Texans",
+                "Equipo": "Buffalo Bills",
                 "Categoría": "Sacks",
-                "Jugador": "Will Anderson Jr.",
-                "Dato publicado": "11.5"
+                "Jugador": "Greg Rousseau",
+                "Dato publicado": "12"
               },
               {
-                "Equipo": "Houston Texans",
+                "Equipo": "Buffalo Bills",
                 "Categoría": "Tackles",
-                "Jugador": "Reed Blankenship",
-                "Dato publicado": "84"
+                "Jugador": "Terrel Bernard",
+                "Dato publicado": "94"
               }
             ],
             "noticias": [
               {
-                "Titular ESPN": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
-                "Enlace": "https://www.espn.com/fantasy/football/story/_/id/50874333/draftkings-nfl-dfs-values-week-16"
+                "Titular ESPN": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
               },
               {
-                "Titular ESPN": "Best bets and top prop plays for Rams-Seahawks on Christmas Day",
-                "Enlace": "https://www.espn.com/espn/betting/story/_/id/50871581/nfl-week-16-odds-rams-seahawks-christmas-preview-bets"
+                "Titular ESPN": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
               },
               {
-                "Titular ESPN": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
-                "Enlace": "https://www.espn.com/espn/betting/story/_/id/50871444/nfl-week-16-odds-bills-broncos-christmas-preview-bets"
+                "Titular ESPN": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa"
               },
               {
-                "Titular ESPN": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies"
+                "Titular ESPN": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago"
               },
               {
-                "Titular ESPN": "Best bets and top prop plays for Packers-Bears on Christmas Day",
-                "Enlace": "https://www.espn.com/espn/betting/story/_/id/50871121/nfl-week-16-odds-packers-bears-christmas-preview-bets"
+                "Titular ESPN": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record"
+              },
+              {
+                "Titular ESPN": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs"
               }
             ],
-            "consulta_utc": "2026-12-24T17:58:06.474063+00:00"
+            "consulta_utc": "2026-12-25T17:58:41.357850+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "L.A. Rams @ Seattle",
+          "fecha_cdmx": "2026-12-25",
+          "hora_cdmx": "19:15",
+          "fuente_covers": "https://www.covers.com/picks/nfl",
+          "proyeccion_covers": [
+            19.75,
+            19.52
+          ],
+          "momios_covers": [
+            "+172",
+            "-190"
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": 36.76,
+            "local": 65.52
+          },
+          "spreads_publicados": "+3.5 -105, -3.5 -105",
+          "totales_publicados": "o38.5 -110, u39.0 -113",
+          "porcentajes_covers": null,
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NFL",
+            "partido": "L.A. Rams @ Seattle",
+            "fecha_cdmx": "2026-12-25",
+            "hora_cdmx": "19:15",
+            "equipo_proyectado": "L.A. Rams",
+            "seleccion_de_referencia": "L.A. Rams ML",
+            "momio_covers": "+172",
+            "umbral_equilibrio_precio": 36.76,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "19.75 - 19.52",
+            "margen_proyectado": 0.23,
+            "total_proyectado": 39.27,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nfl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401873143",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks",
+            "lesiones": [
+              {
+                "Equipo": "Seattle Seahawks",
+                "Jugador": "Julian Neal",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Jugador": "Josh Jobe",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Jugador": "Zach Charbonnet",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Jugador": "Irv Charles",
+                "Estado ESPN": "Questionable",
+                "Motivo": "INJURY_STATUS_QUESTIONABLE"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Jugador": "George Holani",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Jugador": "Omar Speights",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Jugador": "Myles Garrett",
+                "Estado ESPN": "Questionable",
+                "Motivo": "INJURY_STATUS_QUESTIONABLE"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Jugador": "Davante Adams",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Jugador": "Warren McClendon Jr.",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Jugador": "Puka Nacua",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Seattle Seahawks",
+                "Categoría": "Passing Yards",
+                "Jugador": "Sam Darnold",
+                "Dato publicado": "191/298, 2,281 YDS, 19 TD, 11 INT"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Categoría": "Rushing Yards",
+                "Jugador": "Emanuel Wilson",
+                "Dato publicado": "144 CAR, 611 YDS, 3 TD"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Categoría": "Receiving Yards",
+                "Jugador": "Jaxon Smith-Njigba",
+                "Dato publicado": "100 REC, 1,613 YDS, 15 TD"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Categoría": "Sacks",
+                "Jugador": "Byron Murphy II",
+                "Dato publicado": "9"
+              },
+              {
+                "Equipo": "Seattle Seahawks",
+                "Categoría": "Tackles",
+                "Jugador": "Ernest Jones IV",
+                "Dato publicado": "129"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Categoría": "Passing Yards",
+                "Jugador": "Matthew Stafford",
+                "Dato publicado": "322/479, 3,305 YDS, 22 TD, 13 INT"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Categoría": "Rushing Yards",
+                "Jugador": "Blake Corum",
+                "Dato publicado": "192 CAR, 1,080 YDS, 7 TD"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Categoría": "Receiving Yards",
+                "Jugador": "Puka Nacua",
+                "Dato publicado": "70 REC, 715 YDS, 4 TD"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Categoría": "Sacks",
+                "Jugador": "Byron Young",
+                "Dato publicado": "6.5"
+              },
+              {
+                "Equipo": "Los Angeles Rams",
+                "Categoría": "Tackles",
+                "Jugador": "Quentin Lake",
+                "Dato publicado": "95"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+              },
+              {
+                "Titular ESPN": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+              },
+              {
+                "Titular ESPN": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+                "Enlace": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa"
+              },
+              {
+                "Titular ESPN": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago"
+              },
+              {
+                "Titular ESPN": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record"
+              },
+              {
+                "Titular ESPN": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs"
+              }
+            ],
+            "consulta_utc": "2026-12-25T17:58:41.400469+00:00"
           },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
