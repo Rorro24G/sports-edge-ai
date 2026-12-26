@@ -1,6 +1,6 @@
 {
-  "date_cdmx": "2026-12-25",
-  "generated_at_utc": "2026-12-25T17:58:37.881954+00:00",
+  "date_cdmx": "2026-12-26",
+  "generated_at_utc": "2026-12-26T17:00:11.978137+00:00",
   "leagues": {
     "NBA": {
       "coverage": {
@@ -11,39 +11,39 @@
       "events": [
         {
           "liga": "NBA",
-          "partido": "Miami @ Boston",
-          "fecha_cdmx": "2026-12-25",
-          "hora_cdmx": "13:30",
+          "partido": "Portland @ Washington",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "12:00",
           "fuente_covers": "https://www.covers.com/picks/nba",
           "proyeccion_covers": [
-            111.06,
-            117.95
+            115.23,
+            108.31
           ],
           "momios_covers": [
-            "+191",
-            "-220"
+            null,
+            null
           ],
           "probabilidad_implicita_mercado": {
-            "visitante": 34.36,
-            "local": 68.75
+            "visitante": null,
+            "local": null
           },
-          "spreads_publicados": "+6.5 +100, -6.5 -105",
-          "totales_publicados": "o226.5 -109, u227.5 -115",
-          "porcentajes_covers": null,
+          "spreads_publicados": "-5.5 58%, +5.5 51%",
+          "totales_publicados": "o219.5 50%, u219.5 50%",
+          "porcentajes_covers": "58%, 50%, 68%, 51%, 33%",
           "momios_casas": [],
           "referencia_covers": {
             "liga": "NBA",
-            "partido": "Miami @ Boston",
-            "fecha_cdmx": "2026-12-25",
-            "hora_cdmx": "13:30",
-            "equipo_proyectado": "Boston",
-            "seleccion_de_referencia": "Boston ML",
-            "momio_covers": "-220",
-            "umbral_equilibrio_precio": 68.75,
-            "lado_proyectado": "local",
-            "marcador_proyectado": "111.06 - 117.95",
-            "margen_proyectado": 6.89,
-            "total_proyectado": 229.01,
+            "partido": "Portland @ Washington",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "12:00",
+            "equipo_proyectado": "Portland",
+            "seleccion_de_referencia": "Portland ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "115.23 - 108.31",
+            "margen_proyectado": 6.92,
+            "total_proyectado": 223.54,
             "tipo": "PROYECCION_COVERS_NO_VALIDADA",
             "fuente": "https://www.covers.com/picks/nba",
             "vigente_para_analisis_prepartido": true,
@@ -54,121 +54,312 @@
             "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
           },
           "espn": {
-            "evento": "401909098",
+            "evento": "401910187",
             "estado": "PRE",
-            "fuente": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards",
             "lesiones": [
               {
-                "Equipo": "Boston Celtics",
-                "Jugador": "Amari Williams",
+                "Equipo": "Washington Wizards",
+                "Jugador": "Anthony Davis",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Washington Wizards",
+                "Jugador": "Kyshawn George",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Washington Wizards",
+                "Jugador": "Tristan Vukcevic",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Washington Wizards",
+                "Jugador": "Justin Champagnie",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Washington Wizards",
+                "Jugador": "Jamir Watkins",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Portland Trail Blazers",
+                "Jugador": "Damian Lillard",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Portland Trail Blazers",
+                "Jugador": "Vit Krejci",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Portland Trail Blazers",
+                "Jugador": "Shaedon Sharpe",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               }
             ],
             "lideres": [
               {
-                "Equipo": "Boston Celtics",
+                "Equipo": "Washington Wizards",
                 "Categoría": "Points",
-                "Jugador": "Jayson Tatum",
-                "Dato publicado": "27.7"
+                "Jugador": "Anthony Davis",
+                "Dato publicado": "24.3"
               },
               {
-                "Equipo": "Boston Celtics",
+                "Equipo": "Washington Wizards",
                 "Categoría": "Assists",
-                "Jugador": "Jayson Tatum",
-                "Dato publicado": "6.8"
-              },
-              {
-                "Equipo": "Boston Celtics",
-                "Categoría": "Rebounds",
-                "Jugador": "Neemias Queta",
-                "Dato publicado": "7.6"
-              },
-              {
-                "Equipo": "Miami Heat",
-                "Categoría": "Points",
-                "Jugador": "Giannis Antetokounmpo",
-                "Dato publicado": "27.4"
-              },
-              {
-                "Equipo": "Miami Heat",
-                "Categoría": "Assists",
-                "Jugador": "Davion Mitchell",
+                "Jugador": "Trae Young",
                 "Dato publicado": "8.9"
               },
               {
-                "Equipo": "Miami Heat",
+                "Equipo": "Washington Wizards",
                 "Categoría": "Rebounds",
-                "Jugador": "Giannis Antetokounmpo",
-                "Dato publicado": "12.6"
+                "Jugador": "Anthony Davis",
+                "Dato publicado": "11.3"
+              },
+              {
+                "Equipo": "Portland Trail Blazers",
+                "Categoría": "Points",
+                "Jugador": "Deni Avdija",
+                "Dato publicado": "23.4"
+              },
+              {
+                "Equipo": "Portland Trail Blazers",
+                "Categoría": "Assists",
+                "Jugador": "Deni Avdija",
+                "Dato publicado": "6.4"
+              },
+              {
+                "Equipo": "Portland Trail Blazers",
+                "Categoría": "Rebounds",
+                "Jugador": "Donovan Clingan",
+                "Dato publicado": "10.7"
               }
             ],
             "noticias": [
               {
-                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
               },
               {
-                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
-                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
               },
               {
-                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
-              },
-              {
-                "Titular ESPN": "How sustainable is Lakers' early-season success?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
-              },
-              {
-                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
-                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
-              },
-              {
-                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
               }
             ],
-            "consulta_utc": "2026-12-25T17:58:38.137476+00:00"
+            "consulta_utc": "2026-12-26T17:00:13.433082+00:00"
           },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         },
         {
           "liga": "NBA",
-          "partido": "Philadelphia @ L.A. Lakers",
-          "fecha_cdmx": "2026-12-25",
+          "partido": "Charlotte @ Atlanta",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "14:30",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            104.98,
+            108.85
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+5.5 50%, -5.5 50%",
+          "totales_publicados": "o213.5 50%, u213.5 51%",
+          "porcentajes_covers": "50%, 33%, 51%, 67%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "Charlotte @ Atlanta",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "14:30",
+            "equipo_proyectado": "Atlanta",
+            "seleccion_de_referencia": "Atlanta ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "104.98 - 108.85",
+            "margen_proyectado": 3.87,
+            "total_proyectado": 213.83,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401910188",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910188/hornets-hawks",
+            "lesiones": [
+              {
+                "Equipo": "Atlanta Hawks",
+                "Jugador": "Aaron Wiggins",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Atlanta Hawks",
+                "Jugador": "Mouhamed Gueye",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Atlanta Hawks",
+                "Jugador": "CJ McCollum",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Atlanta Hawks",
+                "Jugador": "Jalen Johnson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Atlanta Hawks",
+                "Jugador": "Asa Newell",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Charlotte Hornets",
+                "Jugador": "Coby White",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Charlotte Hornets",
+                "Jugador": "Moussa Diabate",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Charlotte Hornets",
+                "Jugador": "Grayson Allen",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Charlotte Hornets",
+                "Jugador": "Kon Knueppel",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Atlanta Hawks",
+                "Categoría": "Points",
+                "Jugador": "Nickeil Alexander-Walker",
+                "Dato publicado": "20.8"
+              },
+              {
+                "Equipo": "Atlanta Hawks",
+                "Categoría": "Assists",
+                "Jugador": "Jalen Johnson",
+                "Dato publicado": "6.2"
+              },
+              {
+                "Equipo": "Atlanta Hawks",
+                "Categoría": "Rebounds",
+                "Jugador": "Jalen Johnson",
+                "Dato publicado": "8.9"
+              },
+              {
+                "Equipo": "Charlotte Hornets",
+                "Categoría": "Points",
+                "Jugador": "Brandon Miller",
+                "Dato publicado": "19.5"
+              },
+              {
+                "Equipo": "Charlotte Hornets",
+                "Categoría": "Assists",
+                "Jugador": "Coby White",
+                "Dato publicado": "4.2"
+              },
+              {
+                "Equipo": "Charlotte Hornets",
+                "Categoría": "Rebounds",
+                "Jugador": "Moussa Diabate",
+                "Dato publicado": "10.2"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
+              },
+              {
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:13.646612+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Indiana @ Utah",
+          "fecha_cdmx": "2026-12-26",
           "hora_cdmx": "16:00",
           "fuente_covers": "https://www.covers.com/picks/nba",
           "proyeccion_covers": [
-            109.94,
-            111.82
+            116.42,
+            116.26
           ],
           "momios_covers": [
-            "+100",
-            "-110"
+            null,
+            null
           ],
           "probabilidad_implicita_mercado": {
-            "visitante": 50.0,
-            "local": 52.38
+            "visitante": null,
+            "local": null
           },
-          "spreads_publicados": "+1.5 -115, -1.5 +101",
-          "totales_publicados": "o219.5 -108, u220.5 -110",
-          "porcentajes_covers": null,
+          "spreads_publicados": "-2.5 51%, +2.5 49%",
+          "totales_publicados": "o232.5 62%, u233.5 50%",
+          "porcentajes_covers": "51%, 62%, 58%, 49%, 50%, 43%",
           "momios_casas": [],
           "referencia_covers": {
             "liga": "NBA",
-            "partido": "Philadelphia @ L.A. Lakers",
-            "fecha_cdmx": "2026-12-25",
+            "partido": "Indiana @ Utah",
+            "fecha_cdmx": "2026-12-26",
             "hora_cdmx": "16:00",
-            "equipo_proyectado": "L.A. Lakers",
-            "seleccion_de_referencia": "L.A. Lakers ML",
-            "momio_covers": "-110",
-            "umbral_equilibrio_precio": 52.38,
-            "lado_proyectado": "local",
-            "marcador_proyectado": "109.94 - 111.82",
-            "margen_proyectado": 1.88,
-            "total_proyectado": 221.76,
+            "equipo_proyectado": "Indiana",
+            "seleccion_de_referencia": "Indiana ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "116.42 - 116.26",
+            "margen_proyectado": 0.16,
+            "total_proyectado": 232.68,
             "tipo": "PROYECCION_COVERS_NO_VALIDADA",
             "fuente": "https://www.covers.com/picks/nba",
             "vigente_para_analisis_prepartido": true,
@@ -179,145 +370,437 @@
             "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
           },
           "espn": {
-            "evento": "401909099",
+            "evento": "401910189",
             "estado": "PRE",
-            "fuente": "https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910189/pacers-jazz",
             "lesiones": [
               {
-                "Equipo": "Los Angeles Lakers",
-                "Jugador": "Luka Doncic",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Philadelphia 76ers",
-                "Jugador": "Joel Embiid",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Philadelphia 76ers",
-                "Jugador": "Adem Bona",
+                "Equipo": "Utah Jazz",
+                "Jugador": "Lauri Markkanen",
                 "Estado ESPN": "Day-To-Day",
                 "Motivo": "INJURY_STATUS_DAYTODAY"
               },
               {
-                "Equipo": "Philadelphia 76ers",
-                "Jugador": "LeBron James",
+                "Equipo": "Utah Jazz",
+                "Jugador": "Jusuf Nurkic",
                 "Estado ESPN": "Day-To-Day",
                 "Motivo": "INJURY_STATUS_DAYTODAY"
               },
               {
-                "Equipo": "Philadelphia 76ers",
-                "Jugador": "Ariel Hukporti",
+                "Equipo": "Utah Jazz",
+                "Jugador": "Josh Green",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Utah Jazz",
+                "Jugador": "Darryn Peterson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Indiana Pacers",
+                "Jugador": "Tyrese Haliburton",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Indiana Pacers",
+                "Jugador": "Quenton Jackson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Indiana Pacers",
+                "Jugador": "Ben Sheppard",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               }
             ],
             "lideres": [
               {
-                "Equipo": "Los Angeles Lakers",
+                "Equipo": "Utah Jazz",
                 "Categoría": "Points",
-                "Jugador": "Luka Doncic",
-                "Dato publicado": "36.0"
+                "Jugador": "Keyonte George",
+                "Dato publicado": "20.3"
               },
               {
-                "Equipo": "Los Angeles Lakers",
+                "Equipo": "Utah Jazz",
                 "Categoría": "Assists",
-                "Jugador": "Luka Doncic",
-                "Dato publicado": "7.8"
+                "Jugador": "Keyonte George",
+                "Dato publicado": "7.0"
               },
               {
-                "Equipo": "Los Angeles Lakers",
+                "Equipo": "Utah Jazz",
                 "Categoría": "Rebounds",
-                "Jugador": "Walker Kessler",
-                "Dato publicado": "11.2"
+                "Jugador": "Jaxson Hayes",
+                "Dato publicado": "6.3"
               },
               {
-                "Equipo": "Philadelphia 76ers",
+                "Equipo": "Indiana Pacers",
                 "Categoría": "Points",
-                "Jugador": "Tyrese Maxey",
-                "Dato publicado": "24.0"
+                "Jugador": "Pascal Siakam",
+                "Dato publicado": "21.9"
               },
               {
-                "Equipo": "Philadelphia 76ers",
+                "Equipo": "Indiana Pacers",
                 "Categoría": "Assists",
-                "Jugador": "LeBron James",
-                "Dato publicado": "6.5"
+                "Jugador": "Andrew Nembhard",
+                "Dato publicado": "7.6"
               },
               {
-                "Equipo": "Philadelphia 76ers",
+                "Equipo": "Indiana Pacers",
                 "Categoría": "Rebounds",
-                "Jugador": "Joel Embiid",
-                "Dato publicado": "8.8"
+                "Jugador": "Ivica Zubac",
+                "Dato publicado": "10.2"
               }
             ],
             "noticias": [
               {
-                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
               },
               {
-                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
-                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
               },
               {
-                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
-              },
-              {
-                "Titular ESPN": "How sustainable is Lakers' early-season success?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
-              },
-              {
-                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
-                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
-              },
-              {
-                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
               }
             ],
-            "consulta_utc": "2026-12-25T17:58:38.188169+00:00"
+            "consulta_utc": "2026-12-26T17:00:13.715468+00:00"
           },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         },
         {
           "liga": "NBA",
-          "partido": "Oklahoma City @ Minnesota",
-          "fecha_cdmx": "2026-12-25",
+          "partido": "New Orleans @ Brooklyn",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "17:00",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            110.08,
+            112.37
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+2.5 52%, -2.5 49%",
+          "totales_publicados": "o225.5 50%, u225.5 50%",
+          "porcentajes_covers": "52%, 50%, 45%, 49%, 56%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "New Orleans @ Brooklyn",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "17:00",
+            "equipo_proyectado": "Brooklyn",
+            "seleccion_de_referencia": "Brooklyn ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "110.08 - 112.37",
+            "margen_proyectado": 2.29,
+            "total_proyectado": 222.45,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401910190",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910190/pelicans-nets",
+            "lesiones": [
+              {
+                "Equipo": "Brooklyn Nets",
+                "Jugador": "Nolan Traore",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "New Orleans Pelicans",
+                "Jugador": "Karlo Matkovic",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "New Orleans Pelicans",
+                "Jugador": "Bennedict Mathurin",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Brooklyn Nets",
+                "Categoría": "Points",
+                "Jugador": "Julius Randle",
+                "Dato publicado": "22.1"
+              },
+              {
+                "Equipo": "Brooklyn Nets",
+                "Categoría": "Assists",
+                "Jugador": "Julius Randle",
+                "Dato publicado": "4.3"
+              },
+              {
+                "Equipo": "Brooklyn Nets",
+                "Categoría": "Rebounds",
+                "Jugador": "Day'Ron Sharpe",
+                "Dato publicado": "7.9"
+              },
+              {
+                "Equipo": "New Orleans Pelicans",
+                "Categoría": "Points",
+                "Jugador": "Zion Williamson",
+                "Dato publicado": "22.5"
+              },
+              {
+                "Equipo": "New Orleans Pelicans",
+                "Categoría": "Assists",
+                "Jugador": "Jeremiah Fears",
+                "Dato publicado": "5.3"
+              },
+              {
+                "Equipo": "New Orleans Pelicans",
+                "Categoría": "Rebounds",
+                "Jugador": "Yves Missi",
+                "Dato publicado": "7.6"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
+              },
+              {
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:13.789364+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Toronto @ Orlando",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            105.62,
+            110.21
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+4.5 54%, -4.5 49%",
+          "totales_publicados": "o214.5 52%, u215.5 51%",
+          "porcentajes_covers": "54%, 52%, 40%, 49%, 51%, 60%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "Toronto @ Orlando",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Orlando",
+            "seleccion_de_referencia": "Orlando ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "105.62 - 110.21",
+            "margen_proyectado": 4.59,
+            "total_proyectado": 215.83,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401910191",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910191/raptors-magic",
+            "lesiones": [
+              {
+                "Equipo": "Orlando Magic",
+                "Jugador": "Jase Richardson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Orlando Magic",
+                "Jugador": "Franz Wagner",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Orlando Magic",
+                "Jugador": "Paolo Banchero",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Orlando Magic",
+                "Jugador": "Goga Bitadze",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Orlando Magic",
+                "Jugador": "Noah Penda",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Jugador": "Jamison Battle",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Jugador": "Jakob Poeltl",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Jugador": "Trayce Jackson-Davis",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Jugador": "Scottie Barnes",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Jugador": "Kawhi Leonard",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Orlando Magic",
+                "Categoría": "Points",
+                "Jugador": "Franz Wagner",
+                "Dato publicado": "24.7"
+              },
+              {
+                "Equipo": "Orlando Magic",
+                "Categoría": "Assists",
+                "Jugador": "Franz Wagner",
+                "Dato publicado": "7.7"
+              },
+              {
+                "Equipo": "Orlando Magic",
+                "Categoría": "Rebounds",
+                "Jugador": "Wendell Carter Jr.",
+                "Dato publicado": "8.5"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Categoría": "Points",
+                "Jugador": "Scottie Barnes",
+                "Dato publicado": "28.0"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Categoría": "Assists",
+                "Jugador": "Immanuel Quickley",
+                "Dato publicado": "7.0"
+              },
+              {
+                "Equipo": "Toronto Raptors",
+                "Categoría": "Rebounds",
+                "Jugador": "Jakob Poeltl",
+                "Dato publicado": "7.2"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
+              },
+              {
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:13.888793+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Phoenix @ Dallas",
+          "fecha_cdmx": "2026-12-26",
           "hora_cdmx": "19:00",
           "fuente_covers": "https://www.covers.com/picks/nba",
           "proyeccion_covers": [
-            109.9,
-            113.65
+            107.98,
+            113.98
           ],
           "momios_covers": [
-            "+160",
-            "-182"
+            null,
+            null
           ],
           "probabilidad_implicita_mercado": {
-            "visitante": 38.46,
-            "local": 64.54
+            "visitante": null,
+            "local": null
           },
-          "spreads_publicados": "+4.5 -105, -4.5 -108",
-          "totales_publicados": "o222.5 -115, u223.5 -110",
-          "porcentajes_covers": null,
+          "spreads_publicados": "+2.5 50%, -2.5 51%",
+          "totales_publicados": "o221.5 50%, u222.0 53%",
+          "porcentajes_covers": "50%, 44%, 51%, 53%, 57%",
           "momios_casas": [],
           "referencia_covers": {
             "liga": "NBA",
-            "partido": "Oklahoma City @ Minnesota",
-            "fecha_cdmx": "2026-12-25",
+            "partido": "Phoenix @ Dallas",
+            "fecha_cdmx": "2026-12-26",
             "hora_cdmx": "19:00",
-            "equipo_proyectado": "Minnesota",
-            "seleccion_de_referencia": "Minnesota ML",
-            "momio_covers": "-182",
-            "umbral_equilibrio_precio": 64.54,
+            "equipo_proyectado": "Dallas",
+            "seleccion_de_referencia": "Dallas ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
             "lado_proyectado": "local",
-            "marcador_proyectado": "109.9 - 113.65",
-            "margen_proyectado": 3.75,
-            "total_proyectado": 223.55,
+            "marcador_proyectado": "107.98 - 113.98",
+            "margen_proyectado": 6.0,
+            "total_proyectado": 221.96,
             "tipo": "PROYECCION_COVERS_NO_VALIDADA",
             "fuente": "https://www.covers.com/picks/nba",
             "vigente_para_analisis_prepartido": true,
@@ -328,175 +811,157 @@
             "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
           },
           "espn": {
-            "evento": "401909100",
+            "evento": "401910193",
             "estado": "PRE",
-            "fuente": "https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910193/suns-mavericks",
             "lesiones": [
               {
-                "Equipo": "Minnesota Timberwolves",
-                "Jugador": "Donte DiVincenzo",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Minnesota Timberwolves",
-                "Jugador": "Terrence Shannon Jr.",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Minnesota Timberwolves",
-                "Jugador": "Bones Hyland",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Minnesota Timberwolves",
-                "Jugador": "Joan Beringer",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Minnesota Timberwolves",
-                "Jugador": "Jonathan Kuminga",
+                "Equipo": "Dallas Mavericks",
+                "Jugador": "Tobi Lawal",
                 "Estado ESPN": "Day-To-Day",
                 "Motivo": "INJURY_STATUS_DAYTODAY"
               },
               {
-                "Equipo": "Oklahoma City Thunder",
-                "Jugador": "Jaylin Williams",
+                "Equipo": "Dallas Mavericks",
+                "Jugador": "Tarik Biberovic",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Oklahoma City Thunder",
-                "Jugador": "Ajay Mitchell",
+                "Equipo": "Dallas Mavericks",
+                "Jugador": "Naji Marshall",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Dallas Mavericks",
+                "Jugador": "Kyrie Irving",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Oklahoma City Thunder",
-                "Jugador": "Jalen Williams",
+                "Equipo": "Dallas Mavericks",
+                "Jugador": "Jett Howard",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Oklahoma City Thunder",
-                "Jugador": "Thomas Sorber",
+                "Equipo": "Phoenix Suns",
+                "Jugador": "Collin Gillespie",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Oklahoma City Thunder",
-                "Jugador": "Cason Wallace",
+                "Equipo": "Phoenix Suns",
+                "Jugador": "Dillon Brooks",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Phoenix Suns",
+                "Jugador": "Koa Peat",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Phoenix Suns",
+                "Jugador": "Mark Williams",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               }
             ],
             "lideres": [
               {
-                "Equipo": "Minnesota Timberwolves",
+                "Equipo": "Dallas Mavericks",
                 "Categoría": "Points",
-                "Jugador": "LaMelo Ball",
-                "Dato publicado": "19.1"
+                "Jugador": "Cooper Flagg",
+                "Dato publicado": "27.1"
               },
               {
-                "Equipo": "Minnesota Timberwolves",
+                "Equipo": "Dallas Mavericks",
                 "Categoría": "Assists",
-                "Jugador": "LaMelo Ball",
+                "Jugador": "Cooper Flagg",
+                "Dato publicado": "7.9"
+              },
+              {
+                "Equipo": "Dallas Mavericks",
+                "Categoría": "Rebounds",
+                "Jugador": "Cooper Flagg",
+                "Dato publicado": "6.9"
+              },
+              {
+                "Equipo": "Phoenix Suns",
+                "Categoría": "Points",
+                "Jugador": "Devin Booker",
+                "Dato publicado": "26.5"
+              },
+              {
+                "Equipo": "Phoenix Suns",
+                "Categoría": "Assists",
+                "Jugador": "Devin Booker",
+                "Dato publicado": "5.0"
+              },
+              {
+                "Equipo": "Phoenix Suns",
+                "Categoría": "Rebounds",
+                "Jugador": "Miles Bridges",
                 "Dato publicado": "6.5"
-              },
-              {
-                "Equipo": "Minnesota Timberwolves",
-                "Categoría": "Rebounds",
-                "Jugador": "Rudy Gobert",
-                "Dato publicado": "10.4"
-              },
-              {
-                "Equipo": "Oklahoma City Thunder",
-                "Categoría": "Points",
-                "Jugador": "Shai Gilgeous-Alexander",
-                "Dato publicado": "30.5"
-              },
-              {
-                "Equipo": "Oklahoma City Thunder",
-                "Categoría": "Assists",
-                "Jugador": "Shai Gilgeous-Alexander",
-                "Dato publicado": "5.1"
-              },
-              {
-                "Equipo": "Oklahoma City Thunder",
-                "Categoría": "Rebounds",
-                "Jugador": "Isaiah Hartenstein",
-                "Dato publicado": "11.1"
               }
             ],
             "noticias": [
               {
-                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
               },
               {
-                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
-                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
               },
               {
-                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
-              },
-              {
-                "Titular ESPN": "How sustainable is Lakers' early-season success?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
-              },
-              {
-                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
-                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
-              },
-              {
-                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
               }
             ],
-            "consulta_utc": "2026-12-25T17:58:38.245212+00:00"
+            "consulta_utc": "2026-12-26T17:00:14.082254+00:00"
           },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         },
         {
           "liga": "NBA",
-          "partido": "Denver @ Golden State",
-          "fecha_cdmx": "2026-12-25",
-          "hora_cdmx": "21:30",
+          "partido": "Detroit @ Chicago",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "19:00",
           "fuente_covers": "https://www.covers.com/picks/nba",
           "proyeccion_covers": [
-            118.58,
-            116.38
+            113.87,
+            111.0
           ],
           "momios_covers": [
-            "-180",
-            "+165"
+            null,
+            null
           ],
           "probabilidad_implicita_mercado": {
-            "visitante": 64.29,
-            "local": 37.74
+            "visitante": null,
+            "local": null
           },
-          "spreads_publicados": "-4.5 -108, +4.5 -106",
-          "totales_publicados": "o235.5 -110, u236.5 -109",
-          "porcentajes_covers": null,
+          "spreads_publicados": "-4.5 51%, +4.5 50%",
+          "totales_publicados": "o223.5 54%, u224.5 50%",
+          "porcentajes_covers": "51%, 54%, 64%, 50%, 37%",
           "momios_casas": [],
           "referencia_covers": {
             "liga": "NBA",
-            "partido": "Denver @ Golden State",
-            "fecha_cdmx": "2026-12-25",
-            "hora_cdmx": "21:30",
-            "equipo_proyectado": "Denver",
-            "seleccion_de_referencia": "Denver ML",
-            "momio_covers": "-180",
-            "umbral_equilibrio_precio": 64.29,
+            "partido": "Detroit @ Chicago",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "19:00",
+            "equipo_proyectado": "Detroit",
+            "seleccion_de_referencia": "Detroit ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
             "lado_proyectado": "visitante",
-            "marcador_proyectado": "118.58 - 116.38",
-            "margen_proyectado": 2.2,
-            "total_proyectado": 234.96,
+            "marcador_proyectado": "113.87 - 111",
+            "margen_proyectado": 2.87,
+            "total_proyectado": 224.87,
             "tipo": "PROYECCION_COVERS_NO_VALIDADA",
             "fuente": "https://www.covers.com/picks/nba",
             "vigente_para_analisis_prepartido": true,
@@ -507,136 +972,268 @@
             "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
           },
           "espn": {
-            "evento": "401909101",
+            "evento": "401910192",
             "estado": "PRE",
-            "fuente": "https://www.espn.com/nba/game/_/gameId/401909101/nuggets-warriors",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910192/pistons-bulls",
             "lesiones": [
               {
-                "Equipo": "Golden State Warriors",
-                "Jugador": "De'Anthony Melton",
+                "Equipo": "Chicago Bulls",
+                "Jugador": "Caleb Wilson",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Golden State Warriors",
-                "Jugador": "Draymond Green",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Golden State Warriors",
-                "Jugador": "Stephen Curry",
+                "Equipo": "Chicago Bulls",
+                "Jugador": "Patrick Williams",
                 "Estado ESPN": "Day-To-Day",
                 "Motivo": "INJURY_STATUS_DAYTODAY"
               },
               {
-                "Equipo": "Golden State Warriors",
-                "Jugador": "Moses Moody",
+                "Equipo": "Chicago Bulls",
+                "Jugador": "Jalen Smith",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Golden State Warriors",
-                "Jugador": "Jimmy Butler III",
+                "Equipo": "Chicago Bulls",
+                "Jugador": "Noa Essengue",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Detroit Pistons",
+                "Jugador": "Jalen Duren",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Denver Nuggets",
-                "Jugador": "Spencer Jones",
+                "Equipo": "Detroit Pistons",
+                "Jugador": "Cade Cunningham",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Denver Nuggets",
-                "Jugador": "Trevon Brazile",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Denver Nuggets",
-                "Jugador": "DeMar DeRozan",
+                "Equipo": "Detroit Pistons",
+                "Jugador": "Taurean Prince",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               }
             ],
             "lideres": [
               {
-                "Equipo": "Golden State Warriors",
+                "Equipo": "Chicago Bulls",
                 "Categoría": "Points",
-                "Jugador": "Yaxel Lendeborg",
-                "Dato publicado": "18.3"
+                "Jugador": "Norman Powell",
+                "Dato publicado": "21.2"
               },
               {
-                "Equipo": "Golden State Warriors",
+                "Equipo": "Chicago Bulls",
                 "Categoría": "Assists",
-                "Jugador": "Draymond Green",
-                "Dato publicado": "6.0"
-              },
-              {
-                "Equipo": "Golden State Warriors",
-                "Categoría": "Rebounds",
-                "Jugador": "Yaxel Lendeborg",
-                "Dato publicado": "7.2"
-              },
-              {
-                "Equipo": "Denver Nuggets",
-                "Categoría": "Points",
-                "Jugador": "Jamal Murray",
-                "Dato publicado": "26.1"
-              },
-              {
-                "Equipo": "Denver Nuggets",
-                "Categoría": "Assists",
-                "Jugador": "Nikola Jokic",
+                "Jugador": "Josh Giddey",
                 "Dato publicado": "8.9"
               },
               {
-                "Equipo": "Denver Nuggets",
+                "Equipo": "Chicago Bulls",
                 "Categoría": "Rebounds",
-                "Jugador": "Nikola Jokic",
-                "Dato publicado": "10.0"
+                "Jugador": "Jalen Smith",
+                "Dato publicado": "7.5"
+              },
+              {
+                "Equipo": "Detroit Pistons",
+                "Categoría": "Points",
+                "Jugador": "Duncan Robinson",
+                "Dato publicado": "15.3"
+              },
+              {
+                "Equipo": "Detroit Pistons",
+                "Categoría": "Assists",
+                "Jugador": "Ausar Thompson",
+                "Dato publicado": "5.7"
+              },
+              {
+                "Equipo": "Detroit Pistons",
+                "Categoría": "Rebounds",
+                "Jugador": "Ausar Thompson",
+                "Dato publicado": "8.4"
               }
             ],
             "noticias": [
               {
-                "Titular ESPN": "Shaqtin' a Fool: Christmas edition",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878783/christmas-edition"
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
               },
               {
-                "Titular ESPN": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
-                "Enlace": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
               },
               {
-                "Titular ESPN": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts"
-              },
-              {
-                "Titular ESPN": "How sustainable is Lakers' early-season success?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
-              },
-              {
-                "Titular ESPN": "NBA Christmas Day matchups that lived up to the hype",
-                "Enlace": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
-              },
-              {
-                "Titular ESPN": "Why did KAT's Knicks extension come together now?",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
               }
             ],
-            "consulta_utc": "2026-12-25T17:58:38.306012+00:00"
+            "consulta_utc": "2026-12-26T17:00:14.207493+00:00"
           },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         },
         {
           "liga": "NBA",
-          "partido": "San Antonio Spurs @ New York Knicks",
-          "fecha_cdmx": "2026-12-25",
-          "hora_cdmx": "11:00",
-          "fuente_espn": "https://www.espn.com/nba/game?gameId=401909097",
-          "estado": "IN",
-          "datos_covers": "no_verificados_para_este_partido",
+          "partido": "Memphis @ L.A. Clippers",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "21:30",
+          "fuente_covers": "https://www.covers.com/picks/nba",
+          "proyeccion_covers": [
+            114.59,
+            105.68
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "-8.5 53%, +8.5 49%",
+          "totales_publicados": "o220.5 50%, u220.5 51%",
+          "porcentajes_covers": "53%, 50%, 77%, 49%, 51%, 24%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NBA",
+            "partido": "Memphis @ L.A. Clippers",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "21:30",
+            "equipo_proyectado": "Memphis",
+            "seleccion_de_referencia": "Memphis ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "114.59 - 105.68",
+            "margen_proyectado": 8.91,
+            "total_proyectado": 220.27,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nba",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401910194",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nba/game/_/gameId/401910194/grizzlies-clippers",
+            "lesiones": [
+              {
+                "Equipo": "LA Clippers",
+                "Jugador": "Darius Garland",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "LA Clippers",
+                "Jugador": "Isaiah Jackson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "LA Clippers",
+                "Jugador": "Bradley Beal",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "LA Clippers",
+                "Jugador": "Jordan Miller",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Jugador": "Quinten Post",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Jugador": "Karim Lopez",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Jugador": "Lawson Lovering",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Jugador": "Ty Jerome",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Jugador": "GG Jackson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "LA Clippers",
+                "Categoría": "Points",
+                "Jugador": "Darius Garland",
+                "Dato publicado": "18.9"
+              },
+              {
+                "Equipo": "LA Clippers",
+                "Categoría": "Assists",
+                "Jugador": "Darius Garland",
+                "Dato publicado": "6.8"
+              },
+              {
+                "Equipo": "LA Clippers",
+                "Categoría": "Rebounds",
+                "Jugador": "Brook Lopez",
+                "Dato publicado": "5.0"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Categoría": "Points",
+                "Jugador": "Cedric Coward",
+                "Dato publicado": "17.9"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Categoría": "Assists",
+                "Jugador": "Cam Spencer",
+                "Dato publicado": "6.1"
+              },
+              {
+                "Equipo": "Memphis Grizzlies",
+                "Categoría": "Rebounds",
+                "Jugador": "Cedric Coward",
+                "Dato publicado": "7.8"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+                "Enlace": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
+              },
+              {
+                "Titular ESPN": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50882467/game-highlights"
+              },
+              {
+                "Titular ESPN": "Which NBA players have the most triple-doubles of all time?",
+                "Enlace": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:14.344619+00:00"
+          },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         }
@@ -652,242 +1249,39 @@
       "events": [
         {
           "liga": "NFL",
-          "partido": "Green Bay @ Chicago",
-          "fecha_cdmx": "2026-12-25",
-          "hora_cdmx": "12:00",
-          "fuente_covers": "https://www.covers.com/picks/nfl",
-          "proyeccion_covers": [
-            23.42,
-            24.59
-          ],
-          "momios_covers": [
-            "+160",
-            "-172"
-          ],
-          "probabilidad_implicita_mercado": {
-            "visitante": 38.46,
-            "local": 63.24
-          },
-          "spreads_publicados": "+3.5 -115, -3.5 +105",
-          "totales_publicados": "o47.5 -105, u47.5 -105",
-          "porcentajes_covers": null,
-          "momios_casas": [],
-          "referencia_covers": {
-            "liga": "NFL",
-            "partido": "Green Bay @ Chicago",
-            "fecha_cdmx": "2026-12-25",
-            "hora_cdmx": "12:00",
-            "equipo_proyectado": "Chicago",
-            "seleccion_de_referencia": "Chicago ML",
-            "momio_covers": "-172",
-            "umbral_equilibrio_precio": 63.24,
-            "lado_proyectado": "local",
-            "marcador_proyectado": "23.42 - 24.59",
-            "margen_proyectado": 1.17,
-            "total_proyectado": 48.01,
-            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
-            "fuente": "https://www.covers.com/picks/nfl",
-            "vigente_para_analisis_prepartido": true,
-            "probabilidad_propia": null,
-            "ev_propio": null,
-            "pick_validado": false,
-            "stake_recomendado": null,
-            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
-          },
-          "espn": {
-            "evento": "401873141",
-            "estado": "PRE",
-            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
-            "lesiones": [
-              {
-                "Equipo": "Chicago Bears",
-                "Jugador": "Salvon Ahmed",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Jugador": "Case Keenum",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Jugador": "Jordan van den Berg",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Jugador": "Zavier Scott",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Jugador": "Elijah Hicks",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Jugador": "Kaleb Johnson",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Jugador": "Travis Glover",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Jugador": "Donovan Jennings",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Jugador": "Jager Burton",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Jugador": "Collin Oliver",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
-              }
-            ],
-            "lideres": [
-              {
-                "Equipo": "Chicago Bears",
-                "Categoría": "Passing Yards",
-                "Jugador": "Caleb Williams",
-                "Dato publicado": "235/357, 2,919 YDS, 18 TD, 7 INT"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Categoría": "Rushing Yards",
-                "Jugador": "D'Andre Swift",
-                "Dato publicado": "198 CAR, 752 YDS, 12 TD"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Categoría": "Receiving Yards",
-                "Jugador": "Rome Odunze",
-                "Dato publicado": "56 REC, 954 YDS, 5 TD"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Categoría": "Sacks",
-                "Jugador": "Montez Sweat",
-                "Dato publicado": "6"
-              },
-              {
-                "Equipo": "Chicago Bears",
-                "Categoría": "Tackles",
-                "Jugador": "Dillon Thieneman",
-                "Dato publicado": "97"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Categoría": "Passing Yards",
-                "Jugador": "Jordan Love",
-                "Dato publicado": "314/494, 3,877 YDS, 29 TD, 10 INT"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Categoría": "Rushing Yards",
-                "Jugador": "Josh Jacobs",
-                "Dato publicado": "95 CAR, 307 YDS, 3 TD"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Categoría": "Receiving Yards",
-                "Jugador": "Christian Watson",
-                "Dato publicado": "72 REC, 1,188 YDS, 11 TD"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Categoría": "Sacks",
-                "Jugador": "Lukas Van Ness",
-                "Dato publicado": "8"
-              },
-              {
-                "Equipo": "Green Bay Packers",
-                "Categoría": "Tackles",
-                "Jugador": "Evan Williams",
-                "Dato publicado": "111"
-              }
-            ],
-            "noticias": [
-              {
-                "Titular ESPN": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
-              },
-              {
-                "Titular ESPN": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-              },
-              {
-                "Titular ESPN": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa"
-              },
-              {
-                "Titular ESPN": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago"
-              },
-              {
-                "Titular ESPN": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record"
-              },
-              {
-                "Titular ESPN": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs"
-              }
-            ],
-            "consulta_utc": "2026-12-25T17:58:41.316467+00:00"
-          },
-          "pick_propio": null,
-          "estado_pick": "SIN_MODELO_VALIDADO"
-        },
-        {
-          "liga": "NFL",
-          "partido": "Buffalo @ Denver",
-          "fecha_cdmx": "2026-12-25",
+          "partido": "Cincinnati @ Indianapolis",
+          "fecha_cdmx": "2026-12-26",
           "hora_cdmx": "15:30",
           "fuente_covers": "https://www.covers.com/picks/nfl",
           "proyeccion_covers": [
-            25.28,
-            24.35
+            28.65,
+            21.9
           ],
           "momios_covers": [
-            "-169",
-            "+155"
+            null,
+            null
           ],
           "probabilidad_implicita_mercado": {
-            "visitante": 62.83,
-            "local": 39.22
+            "visitante": null,
+            "local": null
           },
-          "spreads_publicados": "-2.5 -135, +2.5 +110",
-          "totales_publicados": "o52.5 -113, u53.5 -110",
-          "porcentajes_covers": null,
+          "spreads_publicados": "-9.5 50%, +9.5 50%",
+          "totales_publicados": "o54.0 52%, u54.5 51%",
+          "porcentajes_covers": "50%, 52%, 81%, 51%, 20%",
           "momios_casas": [],
           "referencia_covers": {
             "liga": "NFL",
-            "partido": "Buffalo @ Denver",
-            "fecha_cdmx": "2026-12-25",
+            "partido": "Cincinnati @ Indianapolis",
+            "fecha_cdmx": "2026-12-26",
             "hora_cdmx": "15:30",
-            "equipo_proyectado": "Buffalo",
-            "seleccion_de_referencia": "Buffalo ML",
-            "momio_covers": "-169",
-            "umbral_equilibrio_precio": 62.83,
+            "equipo_proyectado": "Cincinnati",
+            "seleccion_de_referencia": "Cincinnati ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
             "lado_proyectado": "visitante",
-            "marcador_proyectado": "25.28 - 24.35",
-            "margen_proyectado": 0.93,
-            "total_proyectado": 49.63,
+            "marcador_proyectado": "28.65 - 21.9",
+            "margen_proyectado": 6.75,
+            "total_proyectado": 50.55,
             "tipo": "PROYECCION_COVERS_NO_VALIDADA",
             "fuente": "https://www.covers.com/picks/nfl",
             "vigente_para_analisis_prepartido": true,
@@ -898,199 +1292,199 @@
             "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
           },
           "espn": {
-            "evento": "401873142",
+            "evento": "401873145",
             "estado": "PRE",
-            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
+            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
             "lesiones": [
               {
-                "Equipo": "Denver Broncos",
-                "Jugador": "Jonathon Cooper",
+                "Equipo": "Indianapolis Colts",
+                "Jugador": "Justin Walley",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Denver Broncos",
-                "Jugador": "Alex Singleton",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
+                "Equipo": "Indianapolis Colts",
+                "Jugador": "CJ Allen",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
               },
               {
-                "Equipo": "Denver Broncos",
-                "Jugador": "Malcolm Roach",
+                "Equipo": "Indianapolis Colts",
+                "Jugador": "Grover Stewart",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Indianapolis Colts",
+                "Jugador": "Alec Pierce",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Indianapolis Colts",
+                "Jugador": "Will Mallory",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Cincinnati Bengals",
+                "Jugador": "Kyle Dugger",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Cincinnati Bengals",
+                "Jugador": "Oren Burks",
                 "Estado ESPN": "Questionable",
                 "Motivo": "INJURY_STATUS_QUESTIONABLE"
               },
               {
-                "Equipo": "Denver Broncos",
-                "Jugador": "Mike McGlinchey",
+                "Equipo": "Cincinnati Bengals",
+                "Jugador": "Colbie Young",
                 "Estado ESPN": "Questionable",
                 "Motivo": "INJURY_STATUS_QUESTIONABLE"
               },
               {
-                "Equipo": "Denver Broncos",
-                "Jugador": "Caleb Lohner",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
+                "Equipo": "Cincinnati Bengals",
+                "Jugador": "Chase Brown",
+                "Estado ESPN": "Questionable",
+                "Motivo": "INJURY_STATUS_QUESTIONABLE"
               },
               {
-                "Equipo": "Buffalo Bills",
-                "Jugador": "Zane Durant",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
-              },
-              {
-                "Equipo": "Buffalo Bills",
-                "Jugador": "Landon Jackson",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Buffalo Bills",
-                "Jugador": "Greg Gaines",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
-              },
-              {
-                "Equipo": "Buffalo Bills",
-                "Jugador": "Keleki Latu",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Buffalo Bills",
-                "Jugador": "Greg Rousseau",
+                "Equipo": "Cincinnati Bengals",
+                "Jugador": "Jonathan Allen",
                 "Estado ESPN": "Questionable",
                 "Motivo": "INJURY_STATUS_QUESTIONABLE"
               }
             ],
             "lideres": [
               {
-                "Equipo": "Denver Broncos",
+                "Equipo": "Indianapolis Colts",
                 "Categoría": "Passing Yards",
-                "Jugador": "Bo Nix",
-                "Dato publicado": "292/468, 3,022 YDS, 19 TD, 10 INT"
+                "Jugador": "Anthony Richardson Sr.",
+                "Dato publicado": "53/92, 561 YDS, 3 TD, 1 INT"
               },
               {
-                "Equipo": "Denver Broncos",
+                "Equipo": "Indianapolis Colts",
                 "Categoría": "Rushing Yards",
-                "Jugador": "Jonah Coleman",
-                "Dato publicado": "128 CAR, 505 YDS, 9 TD"
+                "Jugador": "Jonathan Taylor",
+                "Dato publicado": "251 CAR, 1,016 YDS, 10 TD"
               },
               {
-                "Equipo": "Denver Broncos",
+                "Equipo": "Indianapolis Colts",
                 "Categoría": "Receiving Yards",
-                "Jugador": "Jaylen Waddle",
-                "Dato publicado": "50 REC, 566 YDS, 3 TD"
+                "Jugador": "Tyler Warren",
+                "Dato publicado": "58 REC, 460 YDS, 2 TD"
               },
               {
-                "Equipo": "Denver Broncos",
+                "Equipo": "Indianapolis Colts",
                 "Categoría": "Sacks",
-                "Jugador": "Nik Bonitto",
-                "Dato publicado": "8"
+                "Jugador": "Adetomiwa Adebawore",
+                "Dato publicado": "7"
               },
               {
-                "Equipo": "Denver Broncos",
+                "Equipo": "Indianapolis Colts",
                 "Categoría": "Tackles",
-                "Jugador": "Alex Singleton",
-                "Dato publicado": "155"
+                "Jugador": "Bryce Boettcher",
+                "Dato publicado": "78"
               },
               {
-                "Equipo": "Buffalo Bills",
+                "Equipo": "Cincinnati Bengals",
                 "Categoría": "Passing Yards",
-                "Jugador": "Josh Allen",
-                "Dato publicado": "267/416, 3,377 YDS, 24 TD, 14 INT"
+                "Jugador": "Joe Burrow",
+                "Dato publicado": "359/513, 4,016 YDS, 32 TD, 8 INT"
               },
               {
-                "Equipo": "Buffalo Bills",
+                "Equipo": "Cincinnati Bengals",
                 "Categoría": "Rushing Yards",
-                "Jugador": "James Cook III",
-                "Dato publicado": "290 CAR, 1,441 YDS, 13 TD"
+                "Jugador": "Chase Brown",
+                "Dato publicado": "165 CAR, 668 YDS, 2 TD"
               },
               {
-                "Equipo": "Buffalo Bills",
+                "Equipo": "Cincinnati Bengals",
                 "Categoría": "Receiving Yards",
-                "Jugador": "Khalil Shakir",
-                "Dato publicado": "60 REC, 860 YDS, 4 TD"
+                "Jugador": "Ja'Marr Chase",
+                "Dato publicado": "98 REC, 1,297 YDS, 8 TD"
               },
               {
-                "Equipo": "Buffalo Bills",
+                "Equipo": "Cincinnati Bengals",
                 "Categoría": "Sacks",
-                "Jugador": "Greg Rousseau",
-                "Dato publicado": "12"
+                "Jugador": "Boye Mafe",
+                "Dato publicado": "13.5"
               },
               {
-                "Equipo": "Buffalo Bills",
+                "Equipo": "Cincinnati Bengals",
                 "Categoría": "Tackles",
-                "Jugador": "Terrel Bernard",
-                "Dato publicado": "94"
+                "Jugador": "Barrett Carter",
+                "Dato publicado": "110"
               }
             ],
             "noticias": [
               {
-                "Titular ESPN": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+                "Titular ESPN": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50884613/this-young-fan-stoked-get-amon-ra-st-brown-jersey-christmas"
               },
               {
-                "Titular ESPN": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+                "Titular ESPN": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
+                "Enlace": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
               },
               {
-                "Titular ESPN": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa"
+                "Titular ESPN": "Best bets and top prop plays for Saturday's Commanders-Vikings game",
+                "Enlace": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview"
               },
               {
-                "Titular ESPN": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago"
+                "Titular ESPN": "Best bets and top prop plays for Saturday's Bengals-Colts game",
+                "Enlace": "https://www.espn.com/espn/betting/story/_/id/50873890/nfl-week-16-odds-bengals-colts-betting-preview"
               },
               {
-                "Titular ESPN": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record"
+                "Titular ESPN": "Fantasy football flex and superflex rankings for Week 16",
+                "Enlace": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te"
               },
               {
-                "Titular ESPN": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs"
+                "Titular ESPN": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+                "Enlace": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
               }
             ],
-            "consulta_utc": "2026-12-25T17:58:41.357850+00:00"
+            "consulta_utc": "2026-12-26T17:00:15.458149+00:00"
           },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
         },
         {
           "liga": "NFL",
-          "partido": "L.A. Rams @ Seattle",
-          "fecha_cdmx": "2026-12-25",
-          "hora_cdmx": "19:15",
+          "partido": "Washington @ Minnesota",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "19:00",
           "fuente_covers": "https://www.covers.com/picks/nfl",
           "proyeccion_covers": [
-            19.75,
-            19.52
+            21.02,
+            26.03
           ],
           "momios_covers": [
-            "+172",
-            "-190"
+            null,
+            null
           ],
           "probabilidad_implicita_mercado": {
-            "visitante": 36.76,
-            "local": 65.52
+            "visitante": null,
+            "local": null
           },
-          "spreads_publicados": "+3.5 -105, -3.5 -105",
-          "totales_publicados": "o38.5 -110, u39.0 -113",
-          "porcentajes_covers": null,
+          "spreads_publicados": "+7.5 53%, -7.5 47%",
+          "totales_publicados": "o42.5 52%, u43.5 55%",
+          "porcentajes_covers": "53%, 52%, 25%, 47%, 55%, 75%",
           "momios_casas": [],
           "referencia_covers": {
             "liga": "NFL",
-            "partido": "L.A. Rams @ Seattle",
-            "fecha_cdmx": "2026-12-25",
-            "hora_cdmx": "19:15",
-            "equipo_proyectado": "L.A. Rams",
-            "seleccion_de_referencia": "L.A. Rams ML",
-            "momio_covers": "+172",
-            "umbral_equilibrio_precio": 36.76,
-            "lado_proyectado": "visitante",
-            "marcador_proyectado": "19.75 - 19.52",
-            "margen_proyectado": 0.23,
-            "total_proyectado": 39.27,
+            "partido": "Washington @ Minnesota",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "19:00",
+            "equipo_proyectado": "Minnesota",
+            "seleccion_de_referencia": "Minnesota ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "21.02 - 26.03",
+            "margen_proyectado": 5.01,
+            "total_proyectado": 47.05,
             "tipo": "PROYECCION_COVERS_NO_VALIDADA",
             "fuente": "https://www.covers.com/picks/nfl",
             "vigente_para_analisis_prepartido": true,
@@ -1101,160 +1495,160 @@
             "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
           },
           "espn": {
-            "evento": "401873143",
+            "evento": "401873147",
             "estado": "PRE",
-            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks",
+            "fuente": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings",
             "lesiones": [
               {
-                "Equipo": "Seattle Seahawks",
-                "Jugador": "Julian Neal",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
-              },
-              {
-                "Equipo": "Seattle Seahawks",
-                "Jugador": "Josh Jobe",
+                "Equipo": "Minnesota Vikings",
+                "Jugador": "Kyle Van Noy",
                 "Estado ESPN": "Out",
                 "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Seattle Seahawks",
-                "Jugador": "Zach Charbonnet",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
-              },
-              {
-                "Equipo": "Seattle Seahawks",
-                "Jugador": "Irv Charles",
+                "Equipo": "Minnesota Vikings",
+                "Jugador": "James Pierre",
                 "Estado ESPN": "Questionable",
                 "Motivo": "INJURY_STATUS_QUESTIONABLE"
               },
               {
-                "Equipo": "Seattle Seahawks",
-                "Jugador": "George Holani",
+                "Equipo": "Minnesota Vikings",
+                "Jugador": "Josh Oliver",
                 "Estado ESPN": "Injured Reserve",
                 "Motivo": "INJURY_STATUS_IR"
               },
               {
-                "Equipo": "Los Angeles Rams",
-                "Jugador": "Omar Speights",
-                "Estado ESPN": "Out",
-                "Motivo": "INJURY_STATUS_OUT"
+                "Equipo": "Minnesota Vikings",
+                "Jugador": "Gavin Bartholomew",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
               },
               {
-                "Equipo": "Los Angeles Rams",
-                "Jugador": "Myles Garrett",
+                "Equipo": "Minnesota Vikings",
+                "Jugador": "Andrew Van Ginkel",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Washington Commanders",
+                "Jugador": "Frankie Luvu",
                 "Estado ESPN": "Questionable",
                 "Motivo": "INJURY_STATUS_QUESTIONABLE"
               },
               {
-                "Equipo": "Los Angeles Rams",
-                "Jugador": "Davante Adams",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
+                "Equipo": "Washington Commanders",
+                "Jugador": "Quan Martin",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Los Angeles Rams",
-                "Jugador": "Warren McClendon Jr.",
-                "Estado ESPN": "Injured Reserve",
-                "Motivo": "INJURY_STATUS_IR"
+                "Equipo": "Washington Commanders",
+                "Jugador": "Charles Omenihu",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
               },
               {
-                "Equipo": "Los Angeles Rams",
-                "Jugador": "Puka Nacua",
+                "Equipo": "Washington Commanders",
+                "Jugador": "Treylon Burks",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Washington Commanders",
+                "Jugador": "Drew Stevens",
                 "Estado ESPN": "Injured Reserve",
                 "Motivo": "INJURY_STATUS_IR"
               }
             ],
             "lideres": [
               {
-                "Equipo": "Seattle Seahawks",
+                "Equipo": "Minnesota Vikings",
                 "Categoría": "Passing Yards",
-                "Jugador": "Sam Darnold",
-                "Dato publicado": "191/298, 2,281 YDS, 19 TD, 11 INT"
+                "Jugador": "Kirk Cousins",
+                "Dato publicado": "153/222, 1,538 YDS, 8 TD, 8 INT"
               },
               {
-                "Equipo": "Seattle Seahawks",
+                "Equipo": "Minnesota Vikings",
                 "Categoría": "Rushing Yards",
-                "Jugador": "Emanuel Wilson",
-                "Dato publicado": "144 CAR, 611 YDS, 3 TD"
+                "Jugador": "Aaron Jones Sr.",
+                "Dato publicado": "172 CAR, 713 YDS, 5 TD"
               },
               {
-                "Equipo": "Seattle Seahawks",
+                "Equipo": "Minnesota Vikings",
                 "Categoría": "Receiving Yards",
-                "Jugador": "Jaxon Smith-Njigba",
-                "Dato publicado": "100 REC, 1,613 YDS, 15 TD"
+                "Jugador": "Justin Jefferson",
+                "Dato publicado": "83 REC, 983 YDS, 6 TD"
               },
               {
-                "Equipo": "Seattle Seahawks",
+                "Equipo": "Minnesota Vikings",
                 "Categoría": "Sacks",
-                "Jugador": "Byron Murphy II",
-                "Dato publicado": "9"
+                "Jugador": "Andrew Van Ginkel",
+                "Dato publicado": "10"
               },
               {
-                "Equipo": "Seattle Seahawks",
+                "Equipo": "Minnesota Vikings",
                 "Categoría": "Tackles",
-                "Jugador": "Ernest Jones IV",
-                "Dato publicado": "129"
+                "Jugador": "Blake Cashman",
+                "Dato publicado": "103"
               },
               {
-                "Equipo": "Los Angeles Rams",
+                "Equipo": "Washington Commanders",
                 "Categoría": "Passing Yards",
-                "Jugador": "Matthew Stafford",
-                "Dato publicado": "322/479, 3,305 YDS, 22 TD, 13 INT"
+                "Jugador": "Jayden Daniels",
+                "Dato publicado": "209/321, 2,219 YDS, 13 TD, 5 INT"
               },
               {
-                "Equipo": "Los Angeles Rams",
+                "Equipo": "Washington Commanders",
                 "Categoría": "Rushing Yards",
-                "Jugador": "Blake Corum",
-                "Dato publicado": "192 CAR, 1,080 YDS, 7 TD"
+                "Jugador": "Jacory Croskey-Merritt",
+                "Dato publicado": "135 CAR, 516 YDS, 6 TD"
               },
               {
-                "Equipo": "Los Angeles Rams",
+                "Equipo": "Washington Commanders",
                 "Categoría": "Receiving Yards",
-                "Jugador": "Puka Nacua",
-                "Dato publicado": "70 REC, 715 YDS, 4 TD"
+                "Jugador": "Stefon Diggs",
+                "Dato publicado": "59 REC, 649 YDS, 6 TD"
               },
               {
-                "Equipo": "Los Angeles Rams",
+                "Equipo": "Washington Commanders",
                 "Categoría": "Sacks",
-                "Jugador": "Byron Young",
-                "Dato publicado": "6.5"
+                "Jugador": "Odafe Oweh",
+                "Dato publicado": "6"
               },
               {
-                "Equipo": "Los Angeles Rams",
+                "Equipo": "Washington Commanders",
                 "Categoría": "Tackles",
-                "Jugador": "Quentin Lake",
-                "Dato publicado": "95"
+                "Jugador": "Sonny Styles",
+                "Dato publicado": "130"
               }
             ],
             "noticias": [
               {
-                "Titular ESPN": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+                "Titular ESPN": "This young fan is stoked to get an Amon-Ra St. Brown jersey for Christmas",
+                "Enlace": "https://www.espn.com/video/clip/_/id/50884613/this-young-fan-stoked-get-amon-ra-st-brown-jersey-christmas"
               },
               {
-                "Titular ESPN": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+                "Titular ESPN": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
+                "Enlace": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active"
               },
               {
-                "Titular ESPN": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
-                "Enlace": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa"
+                "Titular ESPN": "Best bets and top prop plays for Saturday's Commanders-Vikings game",
+                "Enlace": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview"
               },
               {
-                "Titular ESPN": "Micah Parsons arrives as the Grinch to pivotal Packers' matchup in Chicago",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878745/micah-parsons-arrives-grinch-pivotal-packers-matchup-chicago"
+                "Titular ESPN": "Best bets and top prop plays for Saturday's Bengals-Colts game",
+                "Enlace": "https://www.espn.com/espn/betting/story/_/id/50873890/nfl-week-16-odds-bengals-colts-betting-preview"
               },
               {
-                "Titular ESPN": "'First Take' crew criticizes Sirianni after Ertz doesn't get Eagles' record",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878577/first-take-crew-criticizes-sirianni-ertz-get-eagles-record"
+                "Titular ESPN": "Fantasy football flex and superflex rankings for Week 16",
+                "Enlace": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te"
               },
               {
-                "Titular ESPN": "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-                "Enlace": "https://www.espn.com/video/clip/_/id/50878404/why-tannenbaum-whitner-expect-chiefs-one-done-playoffs"
+                "Titular ESPN": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+                "Enlace": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
               }
             ],
-            "consulta_utc": "2026-12-25T17:58:41.400469+00:00"
+            "consulta_utc": "2026-12-26T17:00:15.527005+00:00"
           },
           "pick_propio": null,
           "estado_pick": "SIN_MODELO_VALIDADO"
@@ -1268,7 +1662,1481 @@
         "espn": "consultado",
         "odds": "sin_proveedor"
       },
-      "events": [],
+      "events": [
+        {
+          "liga": "NHL",
+          "partido": "Tampa Bay @ Florida",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "17:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.99,
+            3.19
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 72%, -1.5 30%",
+          "totales_publicados": "o6.0 52%, u6.5 56%",
+          "porcentajes_covers": "50%, 52%, 72%, 56%, 30%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Tampa Bay @ Florida",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "17:00",
+            "equipo_proyectado": "Florida",
+            "seleccion_de_referencia": "Florida ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.99 - 3.19",
+            "margen_proyectado": 0.2,
+            "total_proyectado": 6.18,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892994",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892994/lightning-panthers",
+            "lesiones": [
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Yanni Gourde",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Emil Lilleberg",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Pontus Holmberg",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Jugador": "Conor Geekie",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Florida Panthers",
+                "Categoría": "Goals",
+                "Jugador": "Brady Tkachuk",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "Florida Panthers",
+                "Categoría": "Assists",
+                "Jugador": "Matthew Tkachuk",
+                "Dato publicado": "34"
+              },
+              {
+                "Equipo": "Florida Panthers",
+                "Categoría": "Points",
+                "Jugador": "Matthew Tkachuk",
+                "Dato publicado": "44"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Categoría": "Goals",
+                "Jugador": "Jake Guentzel",
+                "Dato publicado": "19"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Categoría": "Assists",
+                "Jugador": "Nikita Kucherov",
+                "Dato publicado": "26"
+              },
+              {
+                "Equipo": "Tampa Bay Lightning",
+                "Categoría": "Points",
+                "Jugador": "Jake Guentzel",
+                "Dato publicado": "39"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:17.130190+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "New Jersey @ Buffalo",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.36,
+            3.02
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "-1.5 36%, +1.5 65%",
+          "totales_publicados": "o6.5 52%, u6.5 49%",
+          "porcentajes_covers": "59%, 52%, 36%, 43%, 49%, 65%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "New Jersey @ Buffalo",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "New Jersey",
+            "seleccion_de_referencia": "New Jersey ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "3.36 - 3.02",
+            "margen_proyectado": 0.34,
+            "total_proyectado": 6.38,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892996",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892996/devils-sabres",
+            "lesiones": [
+              {
+                "Equipo": "Buffalo Sabres",
+                "Jugador": "Jiri Kulich",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Jugador": "Ukko-Pekka Luukkonen",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Jugador": "Jason Zucker",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Jugador": "Mattias Samuelsson",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Jugador": "Noah Ostlund",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Jugador": "Brett Pesce",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Jugador": "Johnathan Kovacevic",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Buffalo Sabres",
+                "Categoría": "Goals",
+                "Jugador": "Tage Thompson",
+                "Dato publicado": "21"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Categoría": "Assists",
+                "Jugador": "Zach Benson",
+                "Dato publicado": "26"
+              },
+              {
+                "Equipo": "Buffalo Sabres",
+                "Categoría": "Points",
+                "Jugador": "Tage Thompson",
+                "Dato publicado": "40"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Categoría": "Goals",
+                "Jugador": "Nico Hischier",
+                "Dato publicado": "19"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Categoría": "Assists",
+                "Jugador": "Jack Hughes",
+                "Dato publicado": "33"
+              },
+              {
+                "Equipo": "New Jersey Devils",
+                "Categoría": "Points",
+                "Jugador": "Jack Hughes",
+                "Dato publicado": "51"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:17.378344+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Toronto @ Montreal",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.8,
+            3.48
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 64%, -1.5 37%",
+          "totales_publicados": "o6.0 53%, u6.5 56%",
+          "porcentajes_covers": "43%, 53%, 64%, 58%, 56%, 37%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Toronto @ Montreal",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Montreal",
+            "seleccion_de_referencia": "Montreal ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.8 - 3.48",
+            "margen_proyectado": 0.68,
+            "total_proyectado": 6.28,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892997",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892997/maple-leafs-canadiens",
+            "lesiones": [
+              {
+                "Equipo": "Montreal Canadiens",
+                "Jugador": "Ivan Demidov",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Montreal Canadiens",
+                "Jugador": "Kaiden Guhle",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Chris Tanev",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Marshall Rifai",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "Elvis Merzlikins",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Jugador": "William Villeneuve",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Montreal Canadiens",
+                "Categoría": "Goals",
+                "Jugador": "Cole Caufield",
+                "Dato publicado": "15"
+              },
+              {
+                "Equipo": "Montreal Canadiens",
+                "Categoría": "Assists",
+                "Jugador": "Lane Hutson",
+                "Dato publicado": "30"
+              },
+              {
+                "Equipo": "Montreal Canadiens",
+                "Categoría": "Points",
+                "Jugador": "Lane Hutson",
+                "Dato publicado": "36"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Categoría": "Goals",
+                "Jugador": "Auston Matthews",
+                "Dato publicado": "17"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Categoría": "Assists",
+                "Jugador": "Auston Matthews",
+                "Dato publicado": "23"
+              },
+              {
+                "Equipo": "Toronto Maple Leafs",
+                "Categoría": "Points",
+                "Jugador": "Auston Matthews",
+                "Dato publicado": "40"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:17.514935+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Pittsburgh @ Carolina",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.24,
+            4.12
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 45%, -1.5 56%",
+          "totales_publicados": "o6.5 50%, u6.5 50%",
+          "porcentajes_covers": "23%, 50%, 45%, 77%, 56%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Pittsburgh @ Carolina",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Carolina",
+            "seleccion_de_referencia": "Carolina ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.24 - 4.12",
+            "margen_proyectado": 1.88,
+            "total_proyectado": 6.36,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892999",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892999/penguins-hurricanes",
+            "lesiones": [
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Samuel Girard",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Evgeni Malkin",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Rickard Rakell",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Blake Lizotte",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Jugador": "Owen Pickering",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Carolina Hurricanes",
+                "Categoría": "Goals",
+                "Jugador": "Sebastian Aho",
+                "Dato publicado": "19"
+              },
+              {
+                "Equipo": "Carolina Hurricanes",
+                "Categoría": "Assists",
+                "Jugador": "Sebastian Aho",
+                "Dato publicado": "29"
+              },
+              {
+                "Equipo": "Carolina Hurricanes",
+                "Categoría": "Points",
+                "Jugador": "Sebastian Aho",
+                "Dato publicado": "48"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Categoría": "Goals",
+                "Jugador": "Tommy Novak",
+                "Dato publicado": "13"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Categoría": "Assists",
+                "Jugador": "Erik Karlsson",
+                "Dato publicado": "27"
+              },
+              {
+                "Equipo": "Pittsburgh Penguins",
+                "Categoría": "Points",
+                "Jugador": "Erik Karlsson",
+                "Dato publicado": "33"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:17.657210+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Winnipeg @ Minnesota",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.61,
+            3.58
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 57%, -1.5 44%",
+          "totales_publicados": "o6.0 53%, u6.5 55%",
+          "porcentajes_covers": "34%, 53%, 57%, 67%, 55%, 44%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Winnipeg @ Minnesota",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Minnesota",
+            "seleccion_de_referencia": "Minnesota ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.61 - 3.58",
+            "margen_proyectado": 0.97,
+            "total_proyectado": 6.19,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401893001",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401893001/jets-wild",
+            "lesiones": [
+              {
+                "Equipo": "Minnesota Wild",
+                "Jugador": "Yakov Trenin",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Jugador": "Nico Daws",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Jugador": "Gabriel Vilardi",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Jugador": "Elias Salomonsson",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Jugador": "Dylan DeMelo",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Minnesota Wild",
+                "Categoría": "Goals",
+                "Jugador": "Kirill Kaprizov",
+                "Dato publicado": "23"
+              },
+              {
+                "Equipo": "Minnesota Wild",
+                "Categoría": "Assists",
+                "Jugador": "Quinn Hughes",
+                "Dato publicado": "33"
+              },
+              {
+                "Equipo": "Minnesota Wild",
+                "Categoría": "Points",
+                "Jugador": "Kirill Kaprizov",
+                "Dato publicado": "55"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Categoría": "Goals",
+                "Jugador": "Kyle Connor",
+                "Dato publicado": "27"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Categoría": "Assists",
+                "Jugador": "Mark Scheifele",
+                "Dato publicado": "30"
+              },
+              {
+                "Equipo": "Winnipeg Jets",
+                "Categoría": "Points",
+                "Jugador": "Kyle Connor",
+                "Dato publicado": "47"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:17.784563+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "NY Islanders @ Boston",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.96,
+            3.23
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 68%, -1.5 32%",
+          "totales_publicados": "o6.5 47%, u6.5 53%",
+          "porcentajes_covers": "46%, 47%, 68%, 55%, 53%, 32%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "NY Islanders @ Boston",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Boston",
+            "seleccion_de_referencia": "Boston ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.96 - 3.23",
+            "margen_proyectado": 0.27,
+            "total_proyectado": 6.19,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892995",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins",
+            "lesiones": [
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "Will Borgen",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "Hampus Lindholm",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "Nikita Zadorov",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Jugador": "Elias Lindholm",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Ilya Sorokin",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Bo Horvat",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Mitchell Chaffee",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Ryan Pulock",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Jugador": "Anthony Duclair",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Boston Bruins",
+                "Categoría": "Goals",
+                "Jugador": "Morgan Geekie",
+                "Dato publicado": "12"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Categoría": "Assists",
+                "Jugador": "David Pastrnak",
+                "Dato publicado": "25"
+              },
+              {
+                "Equipo": "Boston Bruins",
+                "Categoría": "Points",
+                "Jugador": "David Pastrnak",
+                "Dato publicado": "36"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Categoría": "Goals",
+                "Jugador": "Matthew Schaefer",
+                "Dato publicado": "13"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Categoría": "Assists",
+                "Jugador": "Matthew Schaefer",
+                "Dato publicado": "22"
+              },
+              {
+                "Equipo": "New York Islanders",
+                "Categoría": "Points",
+                "Jugador": "Matthew Schaefer",
+                "Dato publicado": "35"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:17.854275+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Detroit @ Nashville",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "18:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.83,
+            3.27
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 67%, -1.5 34%",
+          "totales_publicados": "o6.0 53%, u6.5 55%",
+          "porcentajes_covers": "45%, 53%, 67%, 56%, 55%, 34%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Detroit @ Nashville",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "18:00",
+            "equipo_proyectado": "Nashville",
+            "seleccion_de_referencia": "Nashville ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.83 - 3.27",
+            "margen_proyectado": 0.44,
+            "total_proyectado": 6.1,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401893000",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401893000/red-wings-predators",
+            "lesiones": [
+              {
+                "Equipo": "Detroit Red Wings",
+                "Jugador": "Ben Chiarot",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Jugador": "Sam Montembeault",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Jugador": "Mason Appleton",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Nashville Predators",
+                "Categoría": "Goals",
+                "Jugador": "Steven Stamkos",
+                "Dato publicado": "19"
+              },
+              {
+                "Equipo": "Nashville Predators",
+                "Categoría": "Assists",
+                "Jugador": "Roman Josi",
+                "Dato publicado": "30"
+              },
+              {
+                "Equipo": "Nashville Predators",
+                "Categoría": "Points",
+                "Jugador": "Filip Forsberg",
+                "Dato publicado": "41"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Categoría": "Goals",
+                "Jugador": "Lucas Raymond",
+                "Dato publicado": "14"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Categoría": "Assists",
+                "Jugador": "Lucas Raymond",
+                "Dato publicado": "23"
+              },
+              {
+                "Equipo": "Detroit Red Wings",
+                "Categoría": "Points",
+                "Jugador": "Lucas Raymond",
+                "Dato publicado": "37"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:17.944719+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Columbus @ Washington",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "19:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.74,
+            3.58
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 59%, -1.5 42%",
+          "totales_publicados": "o6.0 54%, u6.5 55%",
+          "porcentajes_covers": "35%, 54%, 59%, 66%, 55%, 42%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Columbus @ Washington",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "19:00",
+            "equipo_proyectado": "Washington",
+            "seleccion_de_referencia": "Washington ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.74 - 3.58",
+            "margen_proyectado": 0.84,
+            "total_proyectado": 6.32,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401892998",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401892998/blue-jackets-capitals",
+            "lesiones": [
+              {
+                "Equipo": "Washington Capitals",
+                "Jugador": "Jordan Kyrou",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Jugador": "Boone Jenner",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Jugador": "Jakob Chychrun",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Jugador": "Adam Fantilli",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Jugador": "Dmitri Voronkov",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Washington Capitals",
+                "Categoría": "Goals",
+                "Jugador": "Alex Tuch",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Categoría": "Assists",
+                "Jugador": "Cole Hutson",
+                "Dato publicado": "19"
+              },
+              {
+                "Equipo": "Washington Capitals",
+                "Categoría": "Points",
+                "Jugador": "Cole Hutson",
+                "Dato publicado": "33"
+              },
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Categoría": "Goals",
+                "Jugador": "Adam Fantilli",
+                "Dato publicado": "12"
+              },
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Categoría": "Assists",
+                "Jugador": "Zach Werenski",
+                "Dato publicado": "25"
+              },
+              {
+                "Equipo": "Columbus Blue Jackets",
+                "Categoría": "Points",
+                "Jugador": "Zach Werenski",
+                "Dato publicado": "34"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:18.022436+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Vancouver @ Calgary",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "21:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            2.85,
+            3.49
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "+1.5 63%, -1.5 40%",
+          "totales_publicados": "o6.5 50%, u6.5 50%",
+          "porcentajes_covers": "39%, 50%, 63%, 62%, 40%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Vancouver @ Calgary",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "21:00",
+            "equipo_proyectado": "Calgary",
+            "seleccion_de_referencia": "Calgary ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "local",
+            "marcador_proyectado": "2.85 - 3.49",
+            "margen_proyectado": 0.64,
+            "total_proyectado": 6.34,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401893002",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401893002/canucks-flames",
+            "lesiones": [
+              {
+                "Equipo": "Calgary Flames",
+                "Jugador": "Zayne Parekh",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Jugador": "Brennan Othmann",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Jugador": "Kevin Bahl",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Jugador": "Elias Pettersson",
+                "Estado ESPN": "Out",
+                "Motivo": "INJURY_STATUS_OUT"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Jugador": "Jake DeBrusk",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Jugador": "Zeev Buium",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Jugador": "Filip Chytil",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Jugador": "Guillaume Brisebois",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Calgary Flames",
+                "Categoría": "Goals",
+                "Jugador": "Joel Farabee",
+                "Dato publicado": "13"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Categoría": "Assists",
+                "Jugador": "Joel Farabee",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "Calgary Flames",
+                "Categoría": "Points",
+                "Jugador": "Joel Farabee",
+                "Dato publicado": "29"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Categoría": "Goals",
+                "Jugador": "Jonathan Lekkerimaki",
+                "Dato publicado": "11"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Categoría": "Assists",
+                "Jugador": "Brock Boeser",
+                "Dato publicado": "23"
+              },
+              {
+                "Equipo": "Vancouver Canucks",
+                "Categoría": "Points",
+                "Jugador": "Brock Boeser",
+                "Dato publicado": "32"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:18.089795+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Vegas @ San Jose",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "21:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.5,
+            2.96
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "-1.5 39%, +1.5 62%",
+          "totales_publicados": "o6.5 49%, u6.5 52%",
+          "porcentajes_covers": "62%, 49%, 39%, 40%, 52%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Vegas @ San Jose",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "21:00",
+            "equipo_proyectado": "Vegas",
+            "seleccion_de_referencia": "Vegas ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "3.5 - 2.96",
+            "margen_proyectado": 0.54,
+            "total_proyectado": 6.46,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401893004",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401893004/golden-knights-sharks",
+            "lesiones": [
+              {
+                "Equipo": "San Jose Sharks",
+                "Jugador": "Ivar Stenberg",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "San Jose Sharks",
+                "Jugador": "Michael Misa",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "San Jose Sharks",
+                "Jugador": "Yaroslav Askarov",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "San Jose Sharks",
+                "Jugador": "Igor Chernyshov",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "San Jose Sharks",
+                "Jugador": "Quentin Musty",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Vegas Golden Knights",
+                "Jugador": "Rasmus Andersson",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Vegas Golden Knights",
+                "Jugador": "Victor Olofsson",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Vegas Golden Knights",
+                "Jugador": "Brett Howden",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "San Jose Sharks",
+                "Categoría": "Goals",
+                "Jugador": "Macklin Celebrini",
+                "Dato publicado": "16"
+              },
+              {
+                "Equipo": "San Jose Sharks",
+                "Categoría": "Assists",
+                "Jugador": "Macklin Celebrini",
+                "Dato publicado": "38"
+              },
+              {
+                "Equipo": "San Jose Sharks",
+                "Categoría": "Points",
+                "Jugador": "Macklin Celebrini",
+                "Dato publicado": "54"
+              },
+              {
+                "Equipo": "Vegas Golden Knights",
+                "Categoría": "Goals",
+                "Jugador": "Mark Stone",
+                "Dato publicado": "14"
+              },
+              {
+                "Equipo": "Vegas Golden Knights",
+                "Categoría": "Assists",
+                "Jugador": "Mitch Marner",
+                "Dato publicado": "35"
+              },
+              {
+                "Equipo": "Vegas Golden Knights",
+                "Categoría": "Points",
+                "Jugador": "Jack Eichel",
+                "Dato publicado": "44"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:18.217241+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Utah @ Los Angeles",
+          "fecha_cdmx": "2026-12-26",
+          "hora_cdmx": "21:00",
+          "fuente_covers": "https://www.covers.com/picks/nhl",
+          "proyeccion_covers": [
+            3.17,
+            3.11
+          ],
+          "momios_covers": [
+            null,
+            null
+          ],
+          "probabilidad_implicita_mercado": {
+            "visitante": null,
+            "local": null
+          },
+          "spreads_publicados": "-1.5 32%, +1.5 70%",
+          "totales_publicados": "o6.0 54%, u6.5 55%",
+          "porcentajes_covers": "54%, 32%, 47%, 55%, 70%",
+          "momios_casas": [],
+          "referencia_covers": {
+            "liga": "NHL",
+            "partido": "Utah @ Los Angeles",
+            "fecha_cdmx": "2026-12-26",
+            "hora_cdmx": "21:00",
+            "equipo_proyectado": "Utah",
+            "seleccion_de_referencia": "Utah ML",
+            "momio_covers": null,
+            "umbral_equilibrio_precio": null,
+            "lado_proyectado": "visitante",
+            "marcador_proyectado": "3.17 - 3.11",
+            "margen_proyectado": 0.06,
+            "total_proyectado": 6.28,
+            "tipo": "PROYECCION_COVERS_NO_VALIDADA",
+            "fuente": "https://www.covers.com/picks/nhl",
+            "vigente_para_analisis_prepartido": true,
+            "probabilidad_propia": null,
+            "ev_propio": null,
+            "pick_validado": false,
+            "stake_recomendado": null,
+            "motivo_bloqueo": "Sin modelo propio calibrado, momio confirmado en casa y ventaja validada"
+          },
+          "espn": {
+            "evento": "401893003",
+            "estado": "PRE",
+            "fuente": "https://www.espn.com/nhl/game/_/gameId/401893003/mammoth-kings",
+            "lesiones": [
+              {
+                "Equipo": "Los Angeles Kings",
+                "Jugador": "Kevin Fiala",
+                "Estado ESPN": "Day-To-Day",
+                "Motivo": "INJURY_STATUS_DAYTODAY"
+              },
+              {
+                "Equipo": "Los Angeles Kings",
+                "Jugador": "Darcy Kuemper",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Jugador": "Michael Carcone",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Jugador": "Maveric Lamoureux",
+                "Estado ESPN": "Injured Reserve",
+                "Motivo": "INJURY_STATUS_IR"
+              }
+            ],
+            "lideres": [
+              {
+                "Equipo": "Los Angeles Kings",
+                "Categoría": "Goals",
+                "Jugador": "Alex Laferriere",
+                "Dato publicado": "15"
+              },
+              {
+                "Equipo": "Los Angeles Kings",
+                "Categoría": "Assists",
+                "Jugador": "Artemi Panarin",
+                "Dato publicado": "28"
+              },
+              {
+                "Equipo": "Los Angeles Kings",
+                "Categoría": "Points",
+                "Jugador": "Artemi Panarin",
+                "Dato publicado": "42"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Categoría": "Goals",
+                "Jugador": "Logan Cooley",
+                "Dato publicado": "18"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Categoría": "Assists",
+                "Jugador": "Clayton Keller",
+                "Dato publicado": "31"
+              },
+              {
+                "Equipo": "Utah Mammoth",
+                "Categoría": "Points",
+                "Jugador": "Logan Cooley",
+                "Dato publicado": "39"
+              }
+            ],
+            "noticias": [
+              {
+                "Titular ESPN": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+                "Enlace": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+              }
+            ],
+            "consulta_utc": "2026-12-26T17:00:18.289653+00:00"
+          },
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
       "errors": []
     }
   },
