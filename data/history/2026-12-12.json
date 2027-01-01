@@ -1,0 +1,268 @@
+{
+  "date_cdmx": "2026-12-12",
+  "generated_at_utc": "2026-12-13T03:23:42.580273+00:00",
+  "leagues": {
+    "NBA": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NBA",
+          "partido": "Milwaukee Bucks @ Memphis Grizzlies",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "16:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910090/bucks-grizzlies",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Charlotte Hornets @ Washington Wizards",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910091/hornets-wizards",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Orlando Magic @ Philadelphia 76ers",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "18:30",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910092/magic-76ers",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Golden State Warriors @ Cleveland Cavaliers",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910093",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "New York Knicks @ Miami Heat",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "19:30",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910094",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Minnesota Timberwolves @ Phoenix Suns",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "20:00",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910095",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Denver Nuggets @ Utah Jazz",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "20:30",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910096",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Atlanta Hawks @ Portland Trail Blazers",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "21:00",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910097",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NFL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [],
+      "errors": []
+    },
+    "NHL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NHL",
+          "partido": "New Jersey Devils @ Boston Bruins",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892909/devils-bruins",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Montreal Canadiens @ Columbus Blue Jackets",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892910/canadiens-blue-jackets",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Winnipeg Jets @ Minnesota Wild",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "14:30",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892912/jets-wild",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Pittsburgh Penguins @ Tampa Bay Lightning",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "14:30",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892911/penguins-lightning",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Anaheim Ducks @ Buffalo Sabres",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892913/ducks-sabres",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Utah Mammoth @ Chicago Blackhawks",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892917/mammoth-blackhawks",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Florida Panthers @ Detroit Red Wings",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892916/panthers-red-wings",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Edmonton Oilers @ Ottawa Senators",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892915/oilers-senators",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Vegas Golden Knights @ Toronto Maple Leafs",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892914/golden-knights-maple-leafs",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "St. Louis Blues @ Dallas Stars",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892918",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Washington Capitals @ Colorado Avalanche",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "20:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892919",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Vancouver Canucks @ Los Angeles Kings",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "21:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892920",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Nashville Predators @ Seattle Kraken",
+          "fecha_cdmx": "2026-12-12",
+          "hora_cdmx": "21:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892921",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "pick_status": "SIN_MODELO_VALIDADO",
+  "reason": "No existe una probabilidad predictiva propia calibrada y validada"
+}

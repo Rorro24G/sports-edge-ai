@@ -1,0 +1,291 @@
+{
+  "date_cdmx": "2026-12-13",
+  "generated_at_utc": "2026-12-14T02:43:13.844852+00:00",
+  "leagues": {
+    "NBA": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NBA",
+          "partido": "Boston Celtics @ Brooklyn Nets",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "14:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Toronto Raptors @ Oklahoma City Thunder",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "14:30",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910099/raptors-thunder",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Detroit Pistons @ Indiana Pacers",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "16:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910100/pistons-pacers",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "Houston Rockets @ Chicago Bulls",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "17:00",
+          "fuente_espn": "https://www.espn.com/nba/game/_/gameId/401910101/rockets-bulls",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "LA Clippers @ San Antonio Spurs",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910102",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NBA",
+          "partido": "New Orleans Pelicans @ Sacramento Kings",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "20:00",
+          "fuente_espn": "https://www.espn.com/nba/game?gameId=401910103",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NFL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NFL",
+          "partido": "Tampa Bay Buccaneers @ Baltimore Ravens",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "New Orleans Saints @ Carolina Panthers",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Kansas City Chiefs @ Cincinnati Bengals",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Atlanta Falcons @ Cleveland Browns",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Tennessee Titans @ Detroit Lions",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873117/titans-lions",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Chicago Bears @ Miami Dolphins",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Denver Broncos @ New York Jets",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Indianapolis Colts @ Philadelphia Eagles",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Houston Texans @ Washington Commanders",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Los Angeles Chargers @ Las Vegas Raiders",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "15:05",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Los Angeles Rams @ San Francisco 49ers",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "15:25",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "New York Giants @ Seattle Seahawks",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "15:25",
+          "fuente_espn": "https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NFL",
+          "partido": "Buffalo Bills @ Green Bay Packers",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "19:20",
+          "fuente_espn": "https://www.espn.com/nfl/game?gameId=401873122",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    },
+    "NHL": {
+      "coverage": {
+        "covers": "consultado",
+        "espn": "consultado",
+        "odds": "sin_proveedor"
+      },
+      "events": [
+        {
+          "liga": "NHL",
+          "partido": "Boston Bruins @ Carolina Hurricanes",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "12:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892922/bruins-hurricanes",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Columbus Blue Jackets @ New York Rangers",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "17:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892923/blue-jackets-rangers",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Anaheim Ducks @ Toronto Maple Leafs",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "18:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892924/ducks-maple-leafs",
+          "estado": "POST",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        },
+        {
+          "liga": "NHL",
+          "partido": "Tampa Bay Lightning @ St. Louis Blues",
+          "fecha_cdmx": "2026-12-13",
+          "hora_cdmx": "19:00",
+          "fuente_espn": "https://www.espn.com/nhl/game/_/gameId/401892925",
+          "estado": "IN",
+          "datos_covers": "no_verificados_para_este_partido",
+          "pick_propio": null,
+          "estado_pick": "SIN_MODELO_VALIDADO"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "pick_status": "SIN_MODELO_VALIDADO",
+  "reason": "No existe una probabilidad predictiva propia calibrada y validada"
+}
